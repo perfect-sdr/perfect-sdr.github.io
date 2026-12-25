@@ -13,7 +13,7 @@ from fontTools import subset
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
-SITE = "https://github.com/datcal/perfect-sdr"
+SITE = "https://github.com/perfect-sdr/perfect-sdr"
 CODE = f"{SITE}/blob/main/"
 
 # Pictures of docs/screens in the app's repository and the widths the page offers of each.

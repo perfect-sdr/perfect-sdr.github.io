@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MPL-2.0
 // Leads the download links straight to the files. Without an answer from GitHub they lead to the page of the newest version.
-fetch("https://api.github.com/repos/datcal/perfect-sdr/releases/latest")
+fetch("https://api.github.com/repos/perfect-sdr/perfect-sdr/releases/latest")
   .then((answer) => (answer.ok ? answer.json() : Promise.reject(answer.status)))
   .then((release) => {
     for (const link of document.querySelectorAll("[data-file]")) {

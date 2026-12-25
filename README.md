@@ -1,6 +1,6 @@
 # perfect-sdr.github.io
 
-The website of [Perfect SDR](https://github.com/datcal/perfect-sdr): one page about the app and its privacy policy. No framework
+The website of [Perfect SDR](https://github.com/perfect-sdr/perfect-sdr): one page about the app and its privacy policy. No framework
 and no trackers. The only thing the page loads from elsewhere is the newest version of the app, which it asks GitHub for.
 
 | File | Contents |
