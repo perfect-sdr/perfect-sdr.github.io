@@ -10,7 +10,7 @@ and no trackers. The only thing the page loads from elsewhere is the newest vers
 | `build.py` | Puts the site together in `dist` |
 
 What the app's repository already has is not copied into this one. The build takes the pictures from its `docs/screens`, the privacy
-policy from `docs/privacy.md`, and the font and the icon from `apps/desktop/assets`.
+policy from `docs/privacy.md`, the news from `CHANGELOG.md`, and the font and the icon from `apps/desktop/assets`.
 
 ## Try it
 

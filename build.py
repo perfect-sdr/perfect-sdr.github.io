@@ -3,6 +3,7 @@
 """Puts the website together in dist. README.md says how to use it."""
 
 import argparse
+import html
 import re
 import shutil
 from pathlib import Path
@@ -12,19 +13,28 @@ from fontTools import subset
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
-CODE = "https://github.com/datcal/perfect-sdr/blob/main/"
+SITE = "https://github.com/datcal/perfect-sdr"
+CODE = f"{SITE}/blob/main/"
 
 # Pictures of docs/screens in the app's repository and the widths the page offers of each.
 PICTURES = {
-    "desktop-receive": (1000, 1600, 2400),
-    "desktop-satellites": (900, 1800),
-    "desktop-sstv": (900, 1800),
-    "desktop-logbook": (900, 1800),
-    "ipad-listen": (900, 1800),
+    "desktop-receive": (720, 1600, 2400),
+    "desktop-satellites": (720, 1800),
+    "desktop-sstv": (720, 1800),
+    "desktop-logbook": (720, 1800),
+    "ipad-listen": (720, 1800),
+    "ipad-propagation": (720, 1376),
     "iphone-listen": (400, 800),
     "iphone-setting": (400, 800),
     "iphone-satellites": (400, 800),
 }
+# The spectrum and the waterfall of the first radio in desktop-receive.png, for the top of the page.
+STRIP = (656, 362, 3107, 835)
+RELEASES = 3
+
+
+def shrink(picture, width):
+    return picture.resize((width, round(picture.height * width / picture.width)), Image.Resampling.LANCZOS)
 
 
 def pictures(app, out):
@@ -32,17 +42,33 @@ def pictures(app, out):
         with Image.open(app / f"docs/screens/{name}.png") as file:
             picture = file.convert("RGB")
         for width in widths:
-            height = round(picture.height * width / picture.width)
-            picture.resize((width, height), Image.Resampling.LANCZOS).save(out / f"{name}-{width}.webp", quality=84, method=6)
+            shrink(picture, width).save(out / f"{name}-{width}.webp", quality=84, method=6)
         if name == "desktop-receive":
-            # For previews of the link in chats: 1200 x 630 from the top.
-            card = picture.resize((1200, round(picture.height * 1200 / picture.width)), Image.Resampling.LANCZOS)
-            card.crop((0, 0, 1200, 630)).save(out / "card.jpg", quality=88)
+            strip = picture.crop(STRIP)
+            strip.save(out / "strip-2451.webp", quality=84, method=6)
+            shrink(strip, 1500).save(out / "strip-1500.webp", quality=84, method=6)
+            # For previews of the link in chats.
+            shrink(picture, 1200).crop((0, 0, 1200, 630)).save(out / "card.jpg", quality=88)
+
+
+def news(app):
+    """The newest versions in CHANGELOG.md that brought something new."""
+    log = (app / "CHANGELOG.md").read_text(encoding="utf-8")
+    parts = re.split(r"^## \[([\d.]+)\]\S* \(([\d-]+)\)$", log, flags=re.M)[1:]
+    rows = []
+    for version, date, body in zip(*[iter(parts)] * 3):
+        sections = dict(re.findall(r"^### (.+?)\n(.*?)(?=^### |\Z)", body, flags=re.M | re.S))
+        if "Features" not in sections:
+            continue
+        lines = re.findall(r"^\* (?:\*\*[^*]+:\*\* )?(.+?)(?: \(\[.*)?$", sections["Features"], flags=re.M)
+        items = "".join(f"<li>{html.escape(line[0].upper() + line[1:])}</li>" for line in lines)
+        rows.append(f'<h3><a href="{SITE}/releases/tag/v{version}">{version}</a> <time>{date}</time></h3>\n<ul>{items}</ul>')
+    return "\n".join(rows[:RELEASES])
 
 
 def fonts(app, out):
     source = app / "apps/desktop/assets/fonts"
-    for weight in ("Regular", "Medium", "Bold"):
+    for weight in ("Regular", "Bold"):
         subset.main([
             str(source / f"Roboto-{weight}.ttf"), "--unicodes=U+0020-007E,U+00A0-00FF,U+2013,U+2014,U+2018-201D,U+2022,U+2026",
             "--layout-features=kern,liga,tnum", "--flavor=woff2", f"--output-file={out / f'roboto-{weight.lower()}.woff2'}",
@@ -53,14 +79,14 @@ def fonts(app, out):
 def text(app, path):
     """A Markdown file of the app as HTML. Links to other files of its repository lead to GitHub."""
     source = app / path
-    html = markdown.markdown(source.read_text(encoding="utf-8"), extensions=["tables", "sane_lists"])
+    page = markdown.markdown(source.read_text(encoding="utf-8"), extensions=["tables", "sane_lists"])
 
     def link(match):
         target = (source.parent / match[1]).resolve().relative_to(app).as_posix()
         return f'href="{CODE}{target}"'
 
-    html = re.sub(r'href="(?![a-z]+:|#)([^"]+)"', link, html)
-    return html.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
+    page = re.sub(r'href="(?![a-z]+:|#)([^"]+)"', link, page)
+    return page.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
 
 
 def main():
@@ -82,7 +108,8 @@ def main():
     for name in ("style.css", "site.js"):
         shutil.copy(HERE / "src" / name, out / "assets")
 
-    index = (HERE / "src/index.html").read_text(encoding="utf-8").replace("{address}", options.address)
+    index = (HERE / "src/index.html").read_text(encoding="utf-8")
+    index = index.replace("{address}", options.address).replace("{news}", news(options.app))
     (out / "index.html").write_text(index, encoding="utf-8")
     page = (HERE / "src/page.html").read_text(encoding="utf-8")
     page = page.replace("{title}", "Privacy policy").replace("{text}", text(options.app, "docs/privacy.md"))
