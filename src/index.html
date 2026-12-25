@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Perfect SDR</title>
+<meta name="description" content="A free, open source radio receiver for ham radio operators: spectrum and waterfall, satellites, SSTV and a logbook. For Linux, Mac and Windows.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Perfect SDR">
+<meta property="og:description" content="A free, open source radio receiver for ham radio operators.">
+<meta property="og:image" content="{address}assets/card.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/roboto-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="./">Perfect SDR</a>
+  <nav>
+    <a href="#download">Download</a>
+    <a href="https://github.com/datcal/perfect-sdr">GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="intro">
+    <h1>A radio receiver for ham radio operators</h1>
+    <div>
+      <p>Plug in an RTL-SDR stick and see the band around you. Tune with a click, follow satellites, receive pictures and log your
+        contacts, all in one app. Free and open source.</p>
+      <p class="actions">
+        <a class="main" id="get" href="#download">Download</a>
+        <span id="version">For Linux, Mac and Windows</span>
+      </p>
+    </div>
+  </div>
+  <img src="assets/desktop-receive-1600.webp" srcset="assets/desktop-receive-1000.webp 1000w, assets/desktop-receive-1600.webp 1600w, assets/desktop-receive-2400.webp 2400w"
+    sizes="(min-width: 1500px) 1440px, 96vw" width="1600" height="900" fetchpriority="high"
+    alt="The Receive screen with two radios, one on the 2 m band and one on the 70 cm band, each with a spectrum and a waterfall">
+  <p class="note">Signals, callsigns and contacts in all pictures are made up.</p>
+</section>
+
+<section class="job">
+  <div>
+    <h2>Know when the next satellite rises</h2>
+    <p>Enter your grid locator and see every pass over your station. The receiver follows the Doppler shift by itself, and the
+      passes you tick are recorded from rise to set. QO-100 has a screen of its own, with beacon lock and help for aiming the dish.</p>
+  </div>
+  <img loading="lazy" src="assets/desktop-satellites-900.webp" srcset="assets/desktop-satellites-900.webp 900w, assets/desktop-satellites-1800.webp 1800w"
+    sizes="(min-width: 1000px) 62vw, 96vw" width="900" height="506" alt="World map with the path of the ISS, its frequencies and a list of the next passes">
+</section>
+
+<section class="job">
+  <div>
+    <h2>Watch pictures arrive by radio</h2>
+    <p>SSTV pictures, for example from the ISS, are drawn line by line and saved when they end. The app finds out the mode
+      and corrects the slant, also while you listen to something else.</p>
+  </div>
+  <img loading="lazy" src="assets/desktop-sstv-900.webp" srcset="assets/desktop-sstv-900.webp 900w, assets/desktop-sstv-1800.webp 1800w"
+    sizes="(min-width: 1000px) 62vw, 96vw" width="900" height="506" alt="A picture that is being received, beside the waterfall">
+</section>
+
+<section class="job">
+  <div>
+    <h2>Log the contact where you hear it</h2>
+    <p>Type the callsign and press Enter. Date, time, frequency and mode are already there. Make a QSL card from any contact, and
+      exchange your log with other programs as ADIF.</p>
+  </div>
+  <img loading="lazy" src="assets/desktop-logbook-900.webp" srcset="assets/desktop-logbook-900.webp 900w, assets/desktop-logbook-1800.webp 1800w"
+    sizes="(min-width: 1000px) 62vw, 96vw" width="900" height="506" alt="List of contacts with a QSL card and a map">
+</section>
+
+<section class="more">
+  <h2>Also in the app</h2>
+  <dl>
+    <div><dt>Up to four radios</dt><dd>At the same time, each with its own spectrum and waterfall.</dd></div>
+    <div><dt>FM, AM, SSB and CW</dt><dd>With adjustable filters, noise reduction, noise blanker and notch.</dd></div>
+    <div><dt>Rewind</dt><dd>Go back up to a minute and hear the signal you missed.</dd></div>
+    <div><dt>Recording</dt><dd>The sound or everything the radio receives, now or at a time you choose.</dd></div>
+    <div><dt>Scan</dt><dd>Search a whole band or your memories, and see what was heard and when.</dd></div>
+    <div><dt>Shortwave conditions</dt><dd>Which bands are open around you now, and which beacons are sending.</dd></div>
+    <div><dt>What is this signal?</dt><dd>Measure a signal and let the app guess what kind it is.</dd></div>
+    <div><dt>Your transceiver</dt><dd>Icom, Kenwood, Yaesu and others move along with the receiver.</dd></div>
+    <div><dt>Sync</dt><dd>Logbook and memories on all your devices, through a folder or server of your own.</dd></div>
+    <div><dt>Windows and themes</dt><dd>Move any part to another monitor, or write your own theme.</dd></div>
+    <div><dt>AI assistants</dt><dd>Claude and others can operate the app through MCP, if you switch it on.</dd></div>
+    <div><dt>Private</dt><dd>No account, no advertising, no tracking. <a href="privacy.html">Privacy policy</a></dd></div>
+  </dl>
+</section>
+
+<section class="mobile">
+  <div>
+    <h2>On the iPad and the iPhone</h2>
+    <p>The same app, laid out for touch. It connects to a stick on a computer in your network, for example a Raspberry Pi.</p>
+    <p>It is not in the App Store yet. With a Mac you can
+      <a href="https://github.com/datcal/perfect-sdr#ipad-and-iphone">build it yourself</a>.</p>
+  </div>
+  <img class="pad" loading="lazy" src="assets/ipad-listen-900.webp" srcset="assets/ipad-listen-900.webp 900w, assets/ipad-listen-1800.webp 1800w"
+    sizes="(min-width: 1000px) 60vw, 92vw" width="900" height="675" alt="Listen on the iPad with two radios">
+  <div class="phones">
+    <img loading="lazy" src="assets/iphone-listen-400.webp" srcset="assets/iphone-listen-400.webp 400w, assets/iphone-listen-800.webp 800w"
+      sizes="(min-width: 1000px) 18vw, 30vw" width="400" height="867" alt="Listen on the iPhone">
+    <img loading="lazy" src="assets/iphone-setting-400.webp" srcset="assets/iphone-setting-400.webp 400w, assets/iphone-setting-800.webp 800w"
+      sizes="(min-width: 1000px) 18vw, 30vw" width="400" height="867" alt="The filter, opened from below">
+    <img loading="lazy" src="assets/iphone-satellites-400.webp" srcset="assets/iphone-satellites-400.webp 400w, assets/iphone-satellites-800.webp 800w"
+      sizes="(min-width: 1000px) 18vw, 30vw" width="400" height="867" alt="Map with the ISS">
+  </div>
+</section>
+
+<section class="need">
+  <h2>What you need</h2>
+  <div>
+    <p><strong>An RTL-SDR stick</strong>, on USB or on another computer in your network. Most receive from 24 to 1766 MHz. An
+      RTL-SDR v3 also receives shortwave, from 500 kHz on.</p>
+    <p><strong>No stick yet?</strong> Press Try sample signals on the start page and look around with signals the app makes itself.</p>
+    <p><strong>The app only receives.</strong> The Transmit screen records the signal you would send, so that you can hear how you
+      sound. Nothing goes on the air.</p>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <h2>Download</h2>
+  <div class="systems">
+    <div id="windows">
+      <h3>Windows</h3>
+      <p><a data-file="windows-x86_64.zip" href="https://github.com/datcal/perfect-sdr/releases/latest">ZIP, 64-bit</a></p>
+      <p>Unpack it and start <code>perfect-sdr.exe</code>. Windows warns you, because the app is not signed. The stick needs the
+        WinUSB driver, for example from <a href="https://zadig.akeo.ie">Zadig</a>.</p>
+    </div>
+    <div id="mac">
+      <h3>Mac</h3>
+      <p><a data-file="macos-aarch64.zip" href="https://github.com/datcal/perfect-sdr/releases/latest">ZIP, Apple chip</a></p>
+      <p>For macOS 14.2 or newer. macOS blocks the app the first time, because it is not signed.
+        <a href="https://github.com/datcal/perfect-sdr#mac">How to open it</a></p>
+    </div>
+    <div id="linux">
+      <h3>Linux</h3>
+      <table>
+        <thead><tr><th></th><th>PC</th><th>ARM, 64-bit</th></tr></thead>
+        <tbody>
+          <tr><th>Debian, Ubuntu, Raspberry Pi OS</th><td><a data-file="linux-x86_64.deb" href="https://github.com/datcal/perfect-sdr/releases/latest">.deb</a></td><td><a data-file="linux-aarch64.deb" href="https://github.com/datcal/perfect-sdr/releases/latest">.deb</a></td></tr>
+          <tr><th>Fedora</th><td><a data-file="linux-x86_64.rpm" href="https://github.com/datcal/perfect-sdr/releases/latest">.rpm</a></td><td><a data-file="linux-aarch64.rpm" href="https://github.com/datcal/perfect-sdr/releases/latest">.rpm</a></td></tr>
+          <tr><th>Any, without installing</th><td><a data-file="linux-x86_64.AppImage" href="https://github.com/datcal/perfect-sdr/releases/latest">AppImage</a></td><td><a data-file="linux-aarch64.AppImage" href="https://github.com/datcal/perfect-sdr/releases/latest">AppImage</a></td></tr>
+          <tr><th>Any with Flatpak</th><td><a data-file="linux-x86_64.flatpak" href="https://github.com/datcal/perfect-sdr/releases/latest">Flatpak</a></td><td><a data-file="linux-aarch64.flatpak" href="https://github.com/datcal/perfect-sdr/releases/latest">Flatpak</a></td></tr>
+          <tr><th>Only the files</th><td><a data-file="linux-x86_64.tar.gz" href="https://github.com/datcal/perfect-sdr/releases/latest">.tar.gz</a></td><td><a data-file="linux-aarch64.tar.gz" href="https://github.com/datcal/perfect-sdr/releases/latest">.tar.gz</a></td></tr>
+        </tbody>
+      </table>
+      <p>For Ubuntu 22.04, Debian 12 or newer, with a Vulkan graphics driver.
+        <a href="https://github.com/datcal/perfect-sdr#linux">How to install it</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="https://github.com/datcal/perfect-sdr">Source code</a>
+  <a href="https://github.com/datcal/perfect-sdr/releases">What is new</a>
+  <a href="https://github.com/datcal/perfect-sdr/issues">Ask or report a fault</a>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="https://github.com/datcal/perfect-sdr/blob/main/LICENSE">MPL-2.0 license</a>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
