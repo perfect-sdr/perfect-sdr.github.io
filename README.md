@@ -6,6 +6,7 @@ and no trackers. The only thing the page loads from elsewhere is the list of ver
 | File | Contents |
 |---|---|
 | `src/index.html`, `src/style.css`, `src/site.js` | The page |
+| `src/strip.webp` | The spectrum and the waterfall at the top, cut out of a picture of the app |
 | `src/page.html` | The frame around texts that come from the app's repository |
 | `build.py` | Puts the site together in `dist` |
 

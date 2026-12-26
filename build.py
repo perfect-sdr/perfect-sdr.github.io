@@ -28,8 +28,6 @@ PICTURES = {
     "iphone-setting": (400, 800),
     "iphone-satellites": (400, 800),
 }
-# The spectrum and the waterfall of the first radio in desktop-receive.png, for the top of the page.
-STRIP = (860, 204, 3174, 650)
 RELEASES = 3
 
 
@@ -44,11 +42,16 @@ def pictures(app, out):
         for width in widths:
             shrink(picture, width).save(out / f"{name}-{width}.webp", quality=84, method=6)
         if name == "desktop-receive":
-            strip = picture.crop(STRIP)
-            strip.save(out / "strip-2314.webp", quality=84, method=6)
-            shrink(strip, 1500).save(out / "strip-1500.webp", quality=84, method=6)
             # For previews of the link in chats.
             shrink(picture, 1200).crop((0, 0, 1200, 630)).save(out / "card.jpg", quality=88)
+
+
+def strip(out):
+    """The spectrum and the waterfall at the top. Not cut out of a picture of the app, whose parts move with each new design."""
+    with Image.open(HERE / "src/strip.webp") as file:
+        picture = file.convert("RGB")
+    picture.save(out / "strip-2314.webp", quality=84, method=6)
+    shrink(picture, 1500).save(out / "strip-1500.webp", quality=84, method=6)
 
 
 def news(app):
@@ -104,6 +107,7 @@ def main():
     shutil.rmtree(out, ignore_errors=True)
     (out / "assets").mkdir(parents=True)
     pictures(options.app, out / "assets")
+    strip(out / "assets")
     fonts(options.app, out / "assets")
     shutil.copy(options.app / "apps/desktop/assets/icon/perfect-sdr-small.svg", out / "assets/icon.svg")
     for name in ("style.css", "site.js"):
