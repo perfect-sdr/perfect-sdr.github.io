@@ -27,6 +27,10 @@ PICTURES = {
     "iphone-listen": (400, 800),
     "iphone-setting": (400, 800),
     "iphone-satellites": (400, 800),
+    "android-tablet": (720, 1800),
+    "android-listen": (400, 800),
+    "android-satellites": (400, 800),
+    "android-logbook": (400, 800),
 }
 RELEASES = 3
 
