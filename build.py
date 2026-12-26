@@ -29,7 +29,7 @@ PICTURES = {
     "iphone-satellites": (400, 800),
 }
 # The spectrum and the waterfall of the first radio in desktop-receive.png, for the top of the page.
-STRIP = (656, 362, 3107, 835)
+STRIP = (860, 204, 3174, 650)
 RELEASES = 3
 
 
@@ -45,7 +45,7 @@ def pictures(app, out):
             shrink(picture, width).save(out / f"{name}-{width}.webp", quality=84, method=6)
         if name == "desktop-receive":
             strip = picture.crop(STRIP)
-            strip.save(out / "strip-2451.webp", quality=84, method=6)
+            strip.save(out / "strip-2314.webp", quality=84, method=6)
             shrink(strip, 1500).save(out / "strip-1500.webp", quality=84, method=6)
             # For previews of the link in chats.
             shrink(picture, 1200).crop((0, 0, 1200, 630)).save(out / "card.jpg", quality=88)
@@ -60,7 +60,8 @@ def news(app):
         sections = dict(re.findall(r"^### (.+?)\n(.*?)(?=^### |\Z)", body, flags=re.M | re.S))
         if "Features" not in sections:
             continue
-        lines = re.findall(r"^\* (?:\*\*[^*]+:\*\* )?(.+?)(?: \(\[.*)?$", sections["Features"], flags=re.M)
+        features = sections["Features"].replace("* **android:** ", "* Android: ")
+        lines = re.findall(r"^\* (?:\*\*[^*]+:\*\* )?(.+?)(?: \(\[.*)?$", features, flags=re.M)
         items = "".join(f"<li>{html.escape(line[0].upper() + line[1:])}</li>" for line in lines)
         rows.append(f'<h3><a href="{SITE}/releases/tag/v{version}">{version}</a> <time>{date}</time></h3>\n<ul>{items}</ul>')
     return "\n".join(rows[:RELEASES])
@@ -109,7 +110,7 @@ def main():
         shutil.copy(HERE / "src" / name, out / "assets")
 
     index = (HERE / "src/index.html").read_text(encoding="utf-8")
-    index = index.replace("{address}", options.address).replace("{news}", news(options.app))
+    index = index.replace("{address}", options.address).replace("{versions}", str(RELEASES)).replace("{news}", news(options.app))
     (out / "index.html").write_text(index, encoding="utf-8")
     page = (HERE / "src/page.html").read_text(encoding="utf-8")
     page = page.replace("{title}", "Privacy policy").replace("{text}", text(options.app, "docs/privacy.md"))

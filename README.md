@@ -1,7 +1,7 @@
 # perfect-sdr.github.io
 
 The website of [Perfect SDR](https://github.com/perfect-sdr/perfect-sdr): one page about the app and its privacy policy. No framework
-and no trackers. The only thing the page loads from elsewhere is the newest version of the app, which it asks GitHub for.
+and no trackers. The only thing the page loads from elsewhere is the list of versions of the app, which it asks GitHub for.
 
 | File | Contents |
 |---|---|
@@ -26,5 +26,6 @@ python3 -m http.server -d dist
 
 ## Publish
 
-Every push to `main` builds and publishes the site. It is also built once a day, so that changes in the app's repository arrive by
-themselves. To have them at once: Actions, Website, Run workflow. The source under Settings, Pages has to be GitHub Actions.
+Every push to `main` builds and publishes the site. New versions of the app are there at once, with their downloads and
+news, because the page asks GitHub for them. Everything else from the app's repository, such as pictures and the privacy policy,
+arrives by itself with the build that runs every hour. To have them at once: Actions, Website, Run workflow. The source under Settings, Pages has to be GitHub Actions.

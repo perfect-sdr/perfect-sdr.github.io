@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Perfect SDR</title>
-<meta name="description" content="Free SDR receiver software for RTL-SDR sticks on Linux, Windows and macOS, with satellite tracking, SSTV and a logbook.">
+<meta name="description" content="Free SDR receiver software for RTL-SDR sticks on Linux, Windows, macOS and Android, with satellite tracking, SSTV and a logbook.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Perfect SDR">
-<meta property="og:description" content="Free SDR receiver software for RTL-SDR sticks on Linux, Windows and macOS.">
+<meta property="og:description" content="Free SDR receiver software for RTL-SDR sticks on Linux, Windows, macOS and Android.">
 <meta property="og:image" content="{address}assets/card.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,13 +25,13 @@
     <a href="https://github.com/perfect-sdr/perfect-sdr">GitHub</a>
   </nav>
 </header>
-<img class="strip" src="assets/strip-1500.webp" srcset="assets/strip-1500.webp 1500w, assets/strip-2451.webp 2451w" sizes="max(100vw, 1100px)" width="1500" height="289"
+<img class="strip" src="assets/strip-1500.webp" srcset="assets/strip-1500.webp 1500w, assets/strip-2314.webp 2314w" sizes="max(100vw, 1100px)" width="1500" height="289"
   alt="Spectrum and waterfall of the 2 m band in Perfect SDR">
 
 <div class="page">
 <main>
-<p class="first">Perfect SDR is a receiver program for RTL-SDR sticks. It runs on Linux, Windows and macOS, and there is a version for the
-  iPad and the iPhone. It is written in Rust, free, and open source under the MPL-2.0.</p>
+<p class="first">Perfect SDR is a receiver program for RTL-SDR sticks. It runs on Linux, Windows, macOS and Android, and there is a
+  version for the iPad and the iPhone. It is written in Rust, free, and open source under the MPL-2.0.</p>
 <p>Besides the spectrum and the waterfall it has satellite passes with Doppler correction, an SSTV decoder, a band scanner,
   shortwave conditions and a logbook. Up to four sticks can run at once.</p>
 <p>It does not transmit. The Transmit screen only records the signal you would send.</p>
@@ -42,6 +42,7 @@
 <tbody>
 <tr><th>Windows</th><td><a data-file="windows-x86_64.zip" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">zip</a></td><td></td><td class="how">Unpack and start perfect-sdr.exe. Windows warns because the program is not signed.</td></tr>
 <tr><th>macOS 14.2 or newer</th><td></td><td><a data-file="macos-aarch64.zip" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">zip</a></td><td class="how">Apple chips only. Not signed, <a href="https://github.com/perfect-sdr/perfect-sdr#mac">how to open it</a>.</td></tr>
+<tr><th>Android 8 or newer</th><td></td><td><a data-file="android.apk" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">apk</a></td><td class="how">Early version for phones and tablets. <a href="https://github.com/perfect-sdr/perfect-sdr#android">How to install it</a>.</td></tr>
 <tr><th>Debian, Ubuntu, Raspberry Pi OS</th><td><a data-file="linux-x86_64.deb" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">deb</a></td><td><a data-file="linux-aarch64.deb" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">deb</a></td><td class="how"><code>sudo apt install ./perfect-sdr-*.deb</code></td></tr>
 <tr><th>Fedora</th><td><a data-file="linux-x86_64.rpm" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">rpm</a></td><td><a data-file="linux-aarch64.rpm" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">rpm</a></td><td class="how"><code>sudo dnf install ./perfect-sdr-*.rpm</code></td></tr>
 <tr><th>Any Linux</th><td><a data-file="linux-x86_64.AppImage" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">AppImage</a></td><td><a data-file="linux-aarch64.AppImage" href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">AppImage</a></td><td class="how">Make it executable and start it.</td></tr>
@@ -57,7 +58,7 @@
 <h2 id="screenshots">Screenshots</h2>
 <p>The signals, callsigns and contacts in them are made up.</p>
 <div class="shots">
-<figure><a href="assets/desktop-receive-2400.webp"><img loading="lazy" src="assets/desktop-receive-720.webp" width="720" height="405" alt="Receive, two radios"></a><figcaption>Receive, two radios</figcaption></figure>
+<figure><a href="assets/desktop-receive-2400.webp"><img loading="lazy" src="assets/desktop-receive-720.webp" width="720" height="405" alt="Listen, two radios"></a><figcaption>Listen, two radios</figcaption></figure>
 <figure><a href="assets/desktop-satellites-1800.webp"><img loading="lazy" src="assets/desktop-satellites-720.webp" width="720" height="405" alt="Satellites"></a><figcaption>Satellites</figcaption></figure>
 <figure><a href="assets/desktop-sstv-1800.webp"><img loading="lazy" src="assets/desktop-sstv-720.webp" width="720" height="405" alt="SSTV"></a><figcaption>SSTV</figcaption></figure>
 <figure><a href="assets/desktop-logbook-1800.webp"><img loading="lazy" src="assets/desktop-logbook-720.webp" width="720" height="405" alt="Logbook"></a><figcaption>Logbook</figcaption></figure>
@@ -115,7 +116,7 @@
 <tr><th>Other RTL-SDR sticks</th><td>24 to 1766 MHz with most</td><td>Tuners R820T, R820T2, R860 and FC0012. The RTL-SDR Blog V4 is not supported on shortwave</td></tr>
 </tbody>
 </table></div>
-<p>Sticks work on USB, or over the network with <code>rtl_tcp</code>, for example on a Raspberry Pi. The iPad and the iPhone can only use the network.</p>
+<p>Sticks work on USB, or over the network with <code>rtl_tcp</code>, for example on a Raspberry Pi. Android, the iPad and the iPhone can only use the network.</p>
 <p>The frequency and mode of a transceiver can follow the receiver and the other way around: Icom <span>IC-705</span>, <span>IC-7610</span>, <span>IC-9700</span> and <span>IC-905</span>
   over the network, and most Icom, Kenwood and Yaesu radios through Hamlib's <code>rigctld</code>.</p>
 
@@ -125,7 +126,9 @@
 <h2>Current version</h2>
 <p id="version"><a href="https://github.com/perfect-sdr/perfect-sdr/releases/latest">Newest version on GitHub</a></p>
 <h2>News</h2>
+<div id="news" data-versions="{versions}">
 {news}
+</div>
 <p><a href="https://github.com/perfect-sdr/perfect-sdr/blob/main/CHANGELOG.md">All changes</a></p>
 <h2>Help</h2>
 <ul>
