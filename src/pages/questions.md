@@ -112,7 +112,7 @@ Look whether the receiver is muted (key M), whether **Squelch** is too high, and
 one radio only the one you chose last is heard. While scanning there is no sound.
 
 ### The frequency is a little wrong
-That is normal for cheap sticks. Type a frequency you know in Settings, Radios and correction and press **Calibrate**.
+That is normal for cheap sticks. Type a frequency you know in Settings, Radios and press **Calibrate**.
 
 ### FT8 shows signals but no messages
 The clock of the computer is wrong. It has to be right to about a second. Switch on the automatic time of the system.

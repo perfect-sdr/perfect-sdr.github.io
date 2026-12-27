@@ -5,7 +5,10 @@ A program without a window, `perfect-sdr-station`, runs beside the radio, for ex
 tablet or phone tunes the radio and gets sound and waterfall. If the app itself already runs beside the radio, the
 switch **Share this radio** does the same.
 
-![Connecting to a remote station](remote)
+All of it is on one page in the settings, **Remote access**: your stations, the ways from outside with their steps, and the switch that
+makes this computer a station.
+
+![The page Remote access: stations and the ways from outside](remote)
 
 - Works with SDRs on USB, with network radios, and with a transceiver and its sound card
 - Encrypted, with a password that is never sent
@@ -18,7 +21,7 @@ switch **Share this radio** does the same.
 | Way | What it needs |
 |---|---|
 | Tailscale, built in | A free account of your own. No other app, no open port, no change to the router |
-| Headscale | A server of your own |
+| Headscale | A server of your own, entered in the app and at the station |
 | NetBird, WireGuard, ZeroTier | Their own app on both sides |
 | An open port | A change in the router |
 

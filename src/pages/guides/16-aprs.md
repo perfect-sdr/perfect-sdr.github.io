@@ -8,7 +8,7 @@ about: See stations, weather and messages around you on the APRS frequency.
 3. Wait some minutes. Below the waterfall you see who is where, how fast it moves, the weather it measures and messages.
 
 Short, rattling bursts in the waterfall are packets. If you see them but nothing is read, the signal is too weak or the
-stick is beside its frequency: calibrate it in Settings, Radios and correction.
+stick is beside its frequency: calibrate it in Settings, Radios.
 
 The ISS relays APRS on 145.825 MHz at times: tune there while it passes, with the same decoder.
 

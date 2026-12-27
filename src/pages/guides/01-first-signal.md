@@ -54,6 +54,6 @@ the button and can be changed under **Mode**.
 | The stick does not appear | Another program has it. Close SDR#, SDR++ or `rtl_tcp`. On Windows, do step 1 again, also after using another USB socket |
 | Only noise, no stations | Is the antenna plugged in? Set **RF gain** higher, or to Auto |
 | Stripes everywhere that move together | Too much gain. Set **RF gain** lower |
-| Every station is a little beside its frequency | Cheap sticks are. Type a frequency you know in Settings, Radios and correction, and press **Calibrate** |
+| Every station is a little beside its frequency | Cheap sticks are. Type a frequency you know in Settings, Radios, and press **Calibrate** |
 
 Next: [Hear the ISS](iss.html), or [read FT8](ft8.html).

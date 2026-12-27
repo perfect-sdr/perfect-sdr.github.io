@@ -11,9 +11,7 @@ knows.
 2. Choose the type and the port or address, and the speed of the port.
 3. For Hamlib, start its server first, for example for a Green Heron RT-21:
 
-    ```bash
-    rotctld -m 405 -r /dev/ttyUSB0
-    ```
+        rotctld -m 405 -r /dev/ttyUSB0
 
 ## 2. Tell the app how far it turns
 

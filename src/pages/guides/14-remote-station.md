@@ -6,28 +6,34 @@ about: Listen with the phone on the road to the radio at home, without opening a
 
 ## The quick way: the app is already running beside the radio
 
-1. There, choose the receiver of the radio, open Settings, Radios, Remote station and switch on **Share this radio**. The page shows a password.
+1. There, choose the receiver of the radio, open Settings, Remote access and switch on **Share this radio**. The page shows a password.
 2. Switch on **Tailscale** on the same page and sign in.
-3. On the phone, open **Remote station**, switch on Tailscale and sign in with the same account.
+3. On the phone, open Settings, Remote access, choose **Tailscale** and sign in with the same account.
 4. Choose the station in the list and type the password once.
 
-![Connecting to a remote station](remote)
+![This computer as a station, at the bottom of the page Remote access](remote-share)
+
+In the app the radio then has ", remote" behind its name.
 
 The computer must not go to sleep.
+
+## Without Tailscale
+
+The page **Remote access** shows the steps for each way. At home, or with one of these, type the address of the station and its password there.
+
+- **NetBird**: install its app on both sides and sign in with the same account. The address is the one NetBird shows for the computer beside the radio.
+- **Own server**: a Headscale server that belongs to you. Type its address in the app and at the station.
+- **Open port**: forward a TCP port of the router to port 7388 of the computer beside the radio.
 
 ## On a Raspberry Pi without a screen
 
 1. Load the file ending in `linux-aarch64.deb` from the [downloads](../#download) and install it:
 
-    ```bash
-    sudo apt install ./perfect-sdr-*-linux-aarch64.deb
-    ```
+        sudo apt install ./perfect-sdr-*-linux-aarch64.deb
 
 2. Plug in the stick and start the station:
 
-    ```bash
-    perfect-sdr-station --tailscale
-    ```
+        perfect-sdr-station --tailscale
 
 3. Open the address it prints and sign in. Write down the password it shows.
 4. Go on with step 3 above, on the phone.
