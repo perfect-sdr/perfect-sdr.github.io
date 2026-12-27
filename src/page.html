@@ -3,21 +3,32 @@
 <head>
 <meta charset="utf-8">
 <title>{title} | Perfect SDR</title>
+<meta name="description" content="{about}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{root}assets/style.css">
+{data}
 </head>
 <body>
 <header>
-  <h1><a href="./">Perfect SDR</a></h1>
+  <h1><a href="{root}./">Perfect SDR</a></h1>
   <nav>
-    <a href="./#download">Download</a>
-    <a href="https://github.com/perfect-sdr/perfect-sdr#readme">Manual</a>
+    <a href="{root}./#download">Download</a>
+    <a href="{root}features.html">Features</a>
+    <a href="{root}radios.html">Radios</a>
+    <a href="{root}guides.html">Guides</a>
+    <a href="{root}questions.html">Questions</a>
     <a href="https://github.com/perfect-sdr/perfect-sdr">GitHub</a>
   </nav>
 </header>
-<main class="text">
+<div class="page">
+<main>
 {text}
 </main>
+<aside>
+{side}
+</aside>
+</div>
+<footer><a href="{root}privacy.html">Privacy policy</a> <a href="https://github.com/perfect-sdr/perfect-sdr/blob/main/LICENSE">License: MPL-2.0</a> <a href="https://github.com/perfect-sdr/perfect-sdr/issues">Report a problem</a></footer>
 </body>
 </html>

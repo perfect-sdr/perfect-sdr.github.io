@@ -44,20 +44,33 @@ thead th { background: #eee; font-weight: 700; }
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
 .phones { grid-template-columns: repeat(3, minmax(0, 200px)); }
 figure { margin: 0; }
+.wide { margin: 16px 0 20px; }
 figure img { width: 100%; }
 figcaption { font-size: 14px; color: #555; padding-top: 4px; }
 
 footer { border-top: 1px solid #bbb; margin: 0 var(--side); padding: 14px 0 32px; font-size: 14px; }
 footer a { margin-right: 20px; }
 
-.text { max-width: 732px; padding: 28px 16px 48px; margin-left: calc(var(--side) - 16px); }
-.text h1 { font-size: 28px; line-height: 1.25; margin: 0 0 16px; }
+/* The pages about one part each. */
+main > h1 { font-size: 28px; line-height: 1.25; margin: 0 0 16px; }
+main > h2:first-child { margin-top: 0; }
+main ol { margin: 0 0 12px; padding-left: 26px; }
+main td span { white-space: nowrap; }
+pre { background: #f0f0f0; padding: 10px 12px; margin: 0 0 12px; overflow-x: auto; }
+pre code { padding: 0; overflow-wrap: normal; }
+.index { list-style: none; padding: 0; columns: 2; column-gap: 32px; }
+.index li { break-inside: avoid; margin-bottom: 12px; }
+.index a { font-weight: 700; }
+aside h2 a { color: inherit; text-decoration: none; }
+aside a[aria-current] { color: inherit; font-weight: 700; text-decoration: none; }
+
 
 @media (max-width: 860px) {
   .page { grid-template-columns: minmax(0, 1fr); }
   aside h2:first-child { margin-top: 40px; }
 }
 @media (max-width: 560px) {
+  .index { columns: 1; }
   .files .how { display: none; }
   header h1 { width: 100%; }
 }

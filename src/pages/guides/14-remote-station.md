@@ -1,0 +1,47 @@
+title: Use your radio from anywhere
+about: Listen with the phone on the road to the radio at home, without opening a port.
+
+**You need:** a computer that stays on beside the radio, such as a Raspberry Pi 4 or 5 with a 64-bit system, and a free account at
+[Tailscale](https://tailscale.com). At home, in the same network, you do not need the account.
+
+## The quick way: the app is already running beside the radio
+
+1. There, choose the receiver of the radio, open Settings, Radios, Remote station and switch on **Share this radio**. The page shows a password.
+2. Switch on **Tailscale** on the same page and sign in.
+3. On the phone, open **Remote station**, switch on Tailscale and sign in with the same account.
+4. Choose the station in the list and type the password once.
+
+![Connecting to a remote station](remote)
+
+The computer must not go to sleep.
+
+## On a Raspberry Pi without a screen
+
+1. Load the file ending in `linux-aarch64.deb` from the [downloads](../#download) and install it:
+
+    ```bash
+    sudo apt install ./perfect-sdr-*-linux-aarch64.deb
+    ```
+
+2. Plug in the stick and start the station:
+
+    ```bash
+    perfect-sdr-station --tailscale
+    ```
+
+3. Open the address it prints and sign in. Write down the password it shows.
+4. Go on with step 3 above, on the phone.
+
+How to let it start by itself and use a transceiver is in the
+[description of the remote station](https://github.com/perfect-sdr/perfect-sdr/blob/main/docs/remote-station.md).
+
+## How much data
+
+Under **Remote station data**, Low takes about 15 kB per second, which is 54 MB in an hour. Normal takes about 40 kB and
+High up to 300 kB.
+
+## Sending
+
+Somebody has to allow it at the station by hand, after each start: the switch **Other devices may transmit**, or
+`perfect-sdr-station --transmitting on`. Then switch on **Send on the air** in the app. The power goes off by itself when the connection
+breaks. Look up what your license says about stations nobody sits at.

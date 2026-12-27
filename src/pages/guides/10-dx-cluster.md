@@ -1,0 +1,37 @@
+title: Find DX with the cluster
+about: See who is on the air, filter what is new for you, and be told about rare countries.
+
+**You need:** a callsign, because a cluster asks for it, and a radio for the bands you want to hear.
+
+## 1. Switch on the sources
+
+![DX spots](dx-spots)
+
+1. Open **DX spots**.
+2. Switch on **DX cluster**. Under **Node and commands** you can choose another node.
+3. Switch on **POTA spots** if you like parks.
+4. **Skimmer spots** adds what automatic receivers hear. That is a lot: use it with filters.
+
+## 2. Show only what is useful
+
+- **Band:** one band, or as received, which goes along with your radio.
+- **Mode:** voice, CW, FT8 and FT4, or other data.
+- **For the logbook:** new countries, what is new on the band or in the mode, or everything that is not in the log. This only makes sense once your
+  [contacts are in the logbook](import-contacts.html).
+
+## 3. Go there
+
+Press a callsign. The receiver is tuned to it, and the callsign goes into the line of the logbook. With a rotator, **Turn** points
+the antenna there. On the Listen screen the callsigns stand on the waterfall.
+
+A spot says that somebody else hears the station, maybe on another continent. "Heard by" tells who.
+
+## 4. Be told
+
+**Alarm** takes callsigns and references: `3Y*` is every callsign that begins with 3Y, `DE-0001` a park. **Alarm for new countries** tells you
+about each country that is not in your log.
+
+## 5. Help the others
+
+If you hear somebody rare, press **Send a spot**. Look twice at the callsign: everybody on the cluster sees it with yours beside
+it.

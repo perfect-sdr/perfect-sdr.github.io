@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Perfect SDR</title>
-<meta name="description" content="Free SDR receiver software for RTL-SDR sticks on Linux, Windows, macOS and Android, with satellite tracking, SSTV and a logbook.">
+<meta name="description" content="Free SDR and logging software for radio amateurs on Linux, Windows, macOS and Android: SDR receiver, transceiver control, satellites, FT8, SSTV and logbook.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Perfect SDR">
-<meta property="og:description" content="Free SDR receiver software for RTL-SDR sticks on Linux, Windows, macOS and Android.">
+<meta property="og:description" content="Free SDR and logging software for radio amateurs on Linux, Windows, macOS and Android.">
 <meta property="og:image" content="{address}assets/card.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,10 +18,10 @@
   <h1><a href="./">Perfect SDR</a></h1>
   <nav>
     <a href="#download">Download</a>
-    <a href="#screenshots">Screenshots</a>
-    <a href="#features">Features</a>
-    <a href="#hardware">Hardware</a>
-    <a href="https://github.com/perfect-sdr/perfect-sdr#readme">Manual</a>
+    <a href="features.html">Features</a>
+    <a href="radios.html">Radios</a>
+    <a href="guides.html">Guides</a>
+    <a href="questions.html">Questions</a>
     <a href="https://github.com/perfect-sdr/perfect-sdr">GitHub</a>
   </nav>
 </header>
@@ -30,11 +30,12 @@
 
 <div class="page">
 <main>
-<p class="first">Perfect SDR is a receiver program for RTL-SDR sticks. It runs on Linux, Windows, macOS and Android, and there is a
-  version for the iPad and the iPhone. It is written in Rust, free, and open source under the MPL-2.0.</p>
-<p>Besides the spectrum and the waterfall it has satellite passes with Doppler correction, an SSTV decoder, a band scanner,
-  shortwave conditions and a logbook. Up to four sticks can run at once.</p>
-<p>It does not transmit. The Transmit part of the Listen screen only records the signal you would send.</p>
+<p class="first">Perfect SDR is a program for radio amateurs: SDR receiver, transceiver control, satellites, digital modes and logbook in one.
+  It runs on Linux, Windows, macOS and Android, and there is a version for the iPad and the iPhone. It is free, and open source under the MPL-2.0.</p>
+<p>It receives with <a href="radios.html">RTL-SDR, Airspy, HackRF, SDRplay, Pluto and radios on the network</a>, up to four at once, and controls more than
+  {transceivers} <a href="radios.html#transceivers">transceivers</a> of Icom, Kenwood, Yaesu, Elecraft, Xiegu and others. With a Pluto, a HackRF or a transceiver
+  it also transmits.</p>
+<p>New here? <a href="guides/first-signal.html">Your first signal</a> takes about 15 minutes.</p>
 
 <h2 id="download">Download</h2>
 <div class="scroll"><table class="files">
@@ -51,9 +52,9 @@
 </tbody>
 </table></div>
 <p>The Linux files need Ubuntu 22.04, Debian 12 or newer and a graphics driver with Vulkan. For a stick on USB, Linux needs the
-  udev rules of the package <code>rtl-sdr</code>, and Windows the WinUSB driver, which <a href="https://zadig.akeo.ie">Zadig</a> installs.</p>
+  udev rules of the package <code>rtl-sdr</code>, and Windows the WinUSB driver: <a href="guides/first-signal.html">step by step</a>.</p>
 <p>iPad and iPhone: not in the App Store yet. With a Mac you can <a href="https://github.com/perfect-sdr/perfect-sdr#ipad-and-iphone">build it yourself</a>.</p>
-<p>No stick at hand? Press <em>Try sample signals</em> on the start page.</p>
+<p>No stick at hand? Choose <em>Sample signals</em> at the first start.</p>
 
 <h2 id="screenshots">Screenshots</h2>
 <p>The signals, callsigns and contacts in them are made up.</p>
@@ -80,53 +81,49 @@
 </div>
 
 <h2 id="features">Features</h2>
+<p>Each part has a <a href="features.html">page with pictures</a>.</p>
 <h3>Receiving</h3>
 <ul>
-  <li>WFM, NFM, AM, USB, LSB and CW, with adjustable filter width</li>
-  <li>Up to 4 radios with 8 receivers in total</li>
-  <li>AGC, squelch, noise reduction, noise blanker, notch</li>
-  <li>Rewind: the last minute of the whole received band stays in memory and can be tuned again</li>
-  <li>Scanner for whole bands or memories, with a list of what was heard</li>
-  <li>Measuring box in the waterfall, and a guess at the kind of signal</li>
-  <li>Records audio (FLAC, WAV) and I/Q (WAV), also on a schedule</li>
+  <li><a href="features/listen.html">WFM, NFM, AM, USB, LSB and CW</a>, up to 4 radios with 8 receivers, noise reduction, blanker and notch</li>
+  <li><a href="features/recording.html">Rewind</a>: the last minute of the whole band can be tuned again. Recordings of sound and I/Q, also planned</li>
+  <li><a href="features/scan.html">Scanner</a> for whole bands, measuring in the waterfall, and a guess at the kind of signal</li>
+  <li><a href="features/propagation.html">Propagation</a> with WSPR reports, solar data and the NCDXF beacons</li>
 </ul>
 <h3>Satellites</h3>
 <ul>
-  <li>Passes, map, sky plot and Doppler correction for the ISS, <span>SO-50</span>, <span>RS-44</span>, <span>AO-7</span>, <span>FO-29</span> and Meteor-M2 4, and for the CubeSats <span>AO-73</span>,
-    <span>AO-91</span>, <span>JO-97</span> and <span>SONATE-2</span></li>
-  <li>Records marked passes by itself, from rise to set</li>
-  <li><span>QO-100</span>: beacon lock against LNB drift, band plan, dish pointing with a tone, LEILA warning</li>
+  <li><a href="features/satellites.html">Passes, map and Doppler correction</a> for about 1,300 satellites, and recording by itself</li>
+  <li><a href="features/qo-100.html"><span>QO-100</span></a> with beacon lock, band plan, dish pointing with a tone and LEILA warning</li>
+  <li><a href="features/rotator.html">Antenna rotators</a> that follow the satellite</li>
 </ul>
-<h3>SSTV</h3>
+<h3>Digital modes and pictures</h3>
 <ul>
-  <li>Robot 36 and 72, Martin 1 and 2, Scottie 1, 2 and DX, PD50 to PD290, Pasokon P3, P5 and P7, Wraase <span>SC2-120</span> and <span>SC2-180</span></li>
-  <li>Finds the mode and corrects slant by itself, also when the beginning was missed</li>
+  <li><a href="features/ft8.html">FT8 and FT4</a>, reading the whole channel and making contacts</li>
+  <li><a href="features/digital.html">Morse code, RTTY, PSK, Olivia, MFSK, packet radio, APRS</a> and more</li>
+  <li><a href="features/sstv.html">SSTV</a> in 19 modes, recognized by themselves</li>
+</ul>
+<h3>On the air</h3>
+<ul>
+  <li><a href="features/transmit.html">Transmitting</a> with Pluto, HackRF or a transceiver</li>
+  <li><a href="features/transceiver.html">Transceiver control</a> over USB, serial or the network, tied to the waterfall</li>
+  <li><a href="features/remote.html">Remote station</a>: use the radio at home from anywhere, without opening a port</li>
 </ul>
 <h3>Logbook</h3>
 <ul>
-  <li>ADIF import and export</li>
-  <li>QSL cards as PNG, or four on an A4 page to print</li>
-  <li>Sync between devices through a shared folder or your own WebDAV server</li>
-</ul>
-<h3>Other</h3>
-<ul>
-  <li>Propagation screen with WSPR reports, solar data and the NCDXF beacons</li>
-  <li>Every part can be moved into a window of its own</li>
-  <li>Themes are text files</li>
-  <li>Can be controlled through MCP, off by default</li>
+  <li><a href="features/logbook.html">Logbook</a> with all ADIF fields, search, statistics, and contacts from WSJT-X and N1MM</li>
+  <li><a href="features/online-logs.html">LoTW, eQSL, QRZ, Club Log, HRDLog, HamQTH and Wavelog</a></li>
+  <li><a href="features/awards.html">25 awards</a> from DXCC to POTA, and callsign lookup</li>
+  <li><a href="features/dx-spots.html">DX cluster</a>, parks and PSK Reporter with a band map and alarms</li>
+  <li><a href="features/contests.html">Contests</a>, <a href="features/qsl-cards.html">QSL cards</a> and <a href="features/sync.html">sync between devices</a></li>
 </ul>
 
-<h2 id="hardware">Hardware</h2>
-<div class="scroll"><table>
-<thead><tr><th>Receiver</th><th>Range</th><th>Notes</th></tr></thead>
-<tbody>
-<tr><th>RTL-SDR v3</th><td>0.5 to 1766 MHz</td><td>Below 24 MHz with direct sampling, switched by itself</td></tr>
-<tr><th>Other RTL-SDR sticks</th><td>24 to 1766 MHz with most</td><td>Tuners R820T, R820T2, R860 and FC0012. The RTL-SDR Blog V4 is not supported on shortwave</td></tr>
-</tbody>
-</table></div>
-<p>Sticks work on USB, or over the network with <code>rtl_tcp</code>, for example on a Raspberry Pi. Android, the iPad and the iPhone can only use the network.</p>
-<p>The frequency and mode of a transceiver can follow the receiver and the other way around: Icom <span>IC-705</span>, <span>IC-7610</span>, <span>IC-9700</span> and <span>IC-905</span>
-  over the network, and most Icom, Kenwood and Yaesu radios through Hamlib's <code>rigctld</code>.</p>
+<h2 id="guides">Guides</h2>
+<ul>
+  <li><a href="guides/first-signal.html">Your first signal</a></li>
+  <li><a href="guides/iss-sstv.html">Receive pictures from the ISS</a></li>
+  <li><a href="guides/ft8.html">Read FT8, and make a contact</a></li>
+  <li><a href="guides/import-contacts.html">Import and export contacts</a></li>
+  <li><a href="guides.html">All guides</a></li>
+</ul>
 
 </main>
 
@@ -140,9 +137,11 @@
 <p><a href="https://github.com/perfect-sdr/perfect-sdr/blob/main/CHANGELOG.md">All changes</a></p>
 <h2>Help</h2>
 <ul>
+  <li><a href="guides.html">Guides</a></li>
+  <li><a href="questions.html">Questions and answers</a></li>
   <li><a href="https://github.com/perfect-sdr/perfect-sdr#readme">Manual</a></li>
   <li><a href="https://github.com/perfect-sdr/perfect-sdr#known-limits">Known limits</a></li>
-  <li><a href="https://github.com/perfect-sdr/perfect-sdr/issues">Questions and bug reports</a></li>
+  <li><a href="https://github.com/perfect-sdr/perfect-sdr/issues">Report a problem</a></li>
   <li><a href="https://github.com/perfect-sdr/perfect-sdr/blob/main/CONTRIBUTING.md">Contributing</a></li>
 </ul>
 </aside>
