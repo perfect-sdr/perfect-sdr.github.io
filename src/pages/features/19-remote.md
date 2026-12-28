@@ -16,6 +16,14 @@ makes this computer a station.
 - Voice, Morse code, FT8 and other digital modes can be sent, once somebody at the station has allowed that by hand. The power goes
   off by itself when the connection breaks
 
+## A transceiver at the station
+
+The [Transceiver screen](transceiver.html) shows it like one beside the computer: buttons, sliders, meters, the second frequency, split, commands and
+macros. Whoever moves the band of the radio also uses its controls, and the others see them.
+
+The page Remote access shows how long the way to the station and back takes, and how much goes through it in a second. The copy button beside a
+station gives its address and password for another device of yours.
+
 ## Several people and radios
 
 - Up to 16 devices use a radio at the same time, each with its own frequency and mode inside the band the radio receives. One of them moves the
