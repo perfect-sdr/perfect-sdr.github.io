@@ -34,6 +34,12 @@ The app has a server for the Model Context Protocol, so Claude and other assista
 off by default, listens only on your computer, and can have a password. It can never switch on transmitting or the microphone.
 Step by step: [Let Claude operate the app](../guides/claude.html).
 
+## Program lock
+
+Settings, **Program lock** keeps others away from your station with a password. Ctrl+Shift+L covers the window, or it locks by itself when nobody
+has used it for a while. Receiving and recording go on, what is being sent ends, and knobs and other programs can change nothing. It does not
+protect the files on the computer.
+
 ## Privacy
 
 No account, no advertising, no tracking. Reports about crashes are only sent if you switch that on. See the
