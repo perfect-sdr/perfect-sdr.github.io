@@ -14,11 +14,19 @@ Recording, or switched off.
 
 ![Recordings: the list, the player and a planned recording](recordings)
 
-- **Audio** records the sound of a receiver as FLAC or WAV, no matter how loud it is played.
+- **Audio** records the sound of a receiver as WAV, FLAC, MP3 or Opus, no matter how loud it is played.
 - **Spectrum** records everything the radio receives as a WAV file with I and Q, about 10 MB per second at 2.4 MHz.
 - A recording begins 5 seconds before you press the button. This can be set from 3 to 10 seconds, or off.
+- A recording can be paused, and split into several files.
 - A spectrum recording can be opened like a radio: tune in it, change the mode, decode SSTV or FT8 from it.
 - I/Q recordings of other programs open too, if their name has the frequency.
+
+## Playing and tidying up
+
+- Pull over the picture of the sound to repeat a part, or press **From here** and **To here** while it plays.
+- Sound plays at half to twice the speed with the same pitch.
+- Each file says its frequency, mode, time, radio, callsign and a note, and other players show them. **Details** changes them.
+- Search by any of these words, sort, make folders, and copy, move or delete several at once with **Select**.
 
 ## Planned recordings
 
