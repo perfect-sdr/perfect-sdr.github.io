@@ -43,3 +43,6 @@ python3 -m http.server -d dist
 Every push to `main` builds and publishes the site. New versions of the app are there at once, with their downloads and
 news, because the page asks GitHub for them. Everything else from the app's repository, such as pictures and the privacy policy,
 arrives by itself with a build every few hours: it is set to every hour, but GitHub skips most of them. To have them at once: Actions, Website, Run workflow. The source under Settings, Pages has to be GitHub Actions.
+
+What is tested and what is experimental comes from `apps/desktop/assets/tried.toml` of the app: the page `tested.html`, the tape on the
+pages of the features and the marks on the start page. Change it there, and both the app and the site follow.

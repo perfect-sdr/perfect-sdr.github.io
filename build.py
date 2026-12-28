@@ -147,6 +147,45 @@ def transceivers(app):
     return f"<table>\n<thead><tr><th>Maker</th><th>Models</th></tr></thead>\n<tbody>{''.join(rows)}</tbody>\n</table>", count
 
 
+def tried(app):
+    """What was used with the real thing and what is experimental, from the file the app shows it from."""
+    return tomllib.loads((app / "apps/desktop/assets/tried.toml").read_text(encoding="utf-8"))["feature"]
+
+
+def tried_table(features, proven):
+    rows, group = [], ""
+    for feature in features:
+        if feature["proven"] != proven:
+            continue
+        if feature["group"] != group:
+            group = feature["group"]
+            rows.append(f'<tr><th colspan="2" class="group">{html.escape(group)}</th></tr>')
+        name = html.escape(feature["name"])
+        if "page" in feature:
+            name = f'<a href="{feature["page"]}.html">{name}</a>'
+        rows.append(f'<tr><th>{name}</th><td>{html.escape(feature["about"])}</td></tr>')
+    return f'<div class="tried">\n<table>\n<tbody>{"".join(rows)}</tbody>\n</table>\n</div>'
+
+
+def caution(features, address, root):
+    """The tape on top of a page about something experimental."""
+    lines = [f for f in features if not f["proven"] and f.get("page") == address.removesuffix(".html")]
+    if not lines:
+        return ""
+    lines = "".join(f'<li>{html.escape(f["name"])}: {html.escape(f["about"])}</li>' for f in lines)
+    return f'<div class="caution"><div class="tape"></div><p><a href="{root}tested.html#experimental">Experimental</a></p><ul>{lines}</ul></div>\n'
+
+
+def marked(index, features):
+    """The start page with a mark behind each link to a page that is experimental as a whole."""
+    def mark(match):
+        states = [f["proven"] for f in features if f.get("page") == match[1]]
+        whole = states and not any(states)
+        return match[0] + (' <a class="mark" href="tested.html#experimental">Experimental</a>' if whole else "")
+
+    return re.sub(r'(?<=<li>)<a href="(features/[^"]+)\.html">.*?</a>', mark, index)
+
+
 def read_pages():
     """The texts in src/pages: a few lines "name: value" at the top, then Markdown."""
     pages = []
@@ -183,6 +222,7 @@ def write_pages(options, sizes):
     pages = read_pages()
     frame = (HERE / "src/page.html").read_text(encoding="utf-8")
     table, count = transceivers(options.app)
+    features = tried(options.app)
     for page in pages:
         root = "../" if page["part"] else ""
 
@@ -194,10 +234,11 @@ def write_pages(options, sizes):
             return f'<ul class="index">{"".join(rows)}</ul>'
 
         body = page["body"].replace("{transceivers}", table).replace("{count}", str(count // 10 * 10))
+        body = body.replace("{tested}", tried_table(features, True)).replace("{experimental}", tried_table(features, False))
         body = re.sub(r"^!\[(.+?)\]\((.+?)\)$", figure(sizes, root), body, flags=re.M)
         body = re.sub(r"^\{pages (\w+)\}$", index, body, flags=re.M)
         reader = markdown.Markdown(extensions=["tables", "sane_lists", "toc", "attr_list", "fenced_code"])
-        body = f"<h1>{html.escape(page['title'])}</h1>\n{reader.convert(body)}"
+        body = f"<h1>{html.escape(page['title'])}</h1>\n{caution(features, page['address'], root)}{reader.convert(body)}"
         body = body.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
 
         # The list at the side: the pages of the same part, or what is on this page.
@@ -273,6 +314,7 @@ def main():
     index = (HERE / "src/index.html").read_text(encoding="utf-8")
     index = index.replace("{address}", options.address).replace("{versions}", str(RELEASES)).replace("{news}", news(options.app))
     index = index.replace("{transceivers}", str(transceivers(options.app)[1] // 10 * 10))
+    index = marked(index, tried(options.app))
     (out / "index.html").write_text(index, encoding="utf-8")
     written = write_pages(options, sizes)
     page = (HERE / "src/page.html").read_text(encoding="utf-8")

@@ -74,3 +74,14 @@ aside a[aria-current] { color: inherit; font-weight: 700; text-decoration: none;
   .files .how { display: none; }
   header h1 { width: 100%; }
 }
+
+/* What is experimental. */
+.tape { height: 12px; background: repeating-linear-gradient(-45deg, #e6b91e 0 12px, #1a1a1a 12px 24px); }
+.caution { border: 1px solid #ccc; margin: 0 0 20px; font-size: 15px; }
+.caution p { margin: 8px 12px 2px; font-weight: 700; }
+.caution ul { margin: 0 12px 8px; }
+.mark { background: #e6b91e; color: #1a1a1a; font-size: 12px; font-weight: 700; padding: 1px 5px; text-decoration: none; white-space: nowrap; }
+.mark:hover { color: #1a1a1a; text-decoration: underline; }
+.tried th { width: 38%; }
+.tried .group { background: #eee; font-weight: 700; width: auto; }
+h2 + .tape { margin-bottom: 12px; }
