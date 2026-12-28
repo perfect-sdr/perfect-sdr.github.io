@@ -10,6 +10,7 @@ an app and without a password. An old PC, a mini PC or a Raspberry Pi with a rec
 - A list of what is on the air now
 - The FT8 and FT4 messages of the band, read by the station for all visitors
 - Names of frequencies in the waterfall, such as nets and beacons
+- Going back up to 30 seconds, to hear again what was just said
 - Recording, and links that lead to a frequency
 - The bands you choose, and what visitors should know about your station, with a logo
 

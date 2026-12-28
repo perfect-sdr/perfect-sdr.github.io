@@ -22,7 +22,24 @@ try everything without one.
 A macro does several things with one press, one step in each line: a mode, a frequency, any control, a command from the manual, a pause or
 Morse code. A snapshot keeps how the whole radio is set. The command tester shows every byte that goes to the radio and comes back.
 
+## Tools
+
+![Tools: tuning, voice messages, a sweep of the 20 m band and the search](transceiver-tools)
+
+Everything that transmits needs **Allow transmitting**.
+
+- **Tune**: a weak carrier for an amplifier or an antenna tuner, with power and SWR beside it. It ends by itself
+- **Sweep and search**: the radio steps through a band and draws a picture of it with its S meter, or stops where it hears a signal. This works
+  without an SDR
+- **Voice messages**: 12 of them, from the microphone or a WAV file, repeated until somebody answers
+- **D-STAR**: callsigns, repeaters, the message, and who was heard, for the Icoms that have it
+- Antenna tuners of Elecraft and LDG, amplifiers of Elecraft and SPE, and the Antenna Genius follow the band of the radio
+- An SDR at the IF output shows the band around the radio, and tuning one tunes the other
+- **Radio files**: write a file for a radio that is missing, and try each line with the radio
+
 ## Own keys and tuning knobs
+
+![Settings, Keyboard: every key can be changed](keyboard)
 
 - Settings, **Keyboard** lists every key. Any function, a macro, a digit of the frequency or push to talk can have a key of its own. The list
   can be saved as a file and brought to another computer
