@@ -1,39 +1,61 @@
 title: Logbook
-about: Log while you listen, search every ADIF field, and exchange contacts with other programs.
+about: A table with any field you like, everything about a station at a glance, and exchange with other programs.
 
-![The logbook with a contact, its QSL card and the map](logbook)
+![The logbook: the table, and below it what is known about the station](logbook)
 
 ## Logging
 
 - Type a callsign and press Enter. Date, time, frequency and mode come from the receiver or the transceiver.
 - The line understands more, such as `Q1ABC 57 59 Maria`: callsign, reports and name in one go.
 - The log is also beside the waterfall, and clicking a DX spot fills in the callsign.
-- Country, zones, distance and direction appear at once. Name and place come from [HamQTH or QRZ](awards.html#callbook).
+- Name and place come from [HamQTH or QRZ](awards.html#callbook).
 - Contacts through a satellite are kept with both frequencies.
 - FT8 contacts are logged by themselves.
 - Several own callsigns, each with its locator, power and antenna.
+- Under **New contacts** you choose what every contact gets by itself: country and zones, your radio and antenna, or solar flux and
+  K index of the moment.
 
-## Contacts from other programs
+## The table
 
-WSJT-X, JTDX, JTAlert, MSHV and N1MM can send their contacts straight into this logbook. They are there the moment you log
-them in the other program.
+- **Columns** puts any field into the table: all of ADIF 3.1.6, and fields of your own. A press on a head sorts by it. Arrangements can be
+  kept under a name.
+- **View** shows contacts that belong together, such as the last 30 days, without a card, or not at LoTW. Save your own views too.
+- The right mouse button opens a menu for a contact. Shift and Ctrl choose several.
+
+## About the station
+
+Choose a contact, and below the table stand:
+
+- The bands and modes you have worked or confirmed with this station, and with its country
+- Earlier contacts with it
+- Cards and online logs: what was sent, and what came back
+- All fields, the QSL card, and the way on the map
+
+Computers and tablets show all of this on the same screen. On a phone it is on the page of the contact.
 
 ## Searching and changing
 
-The search knows every field: `band:20m,40m date>=2026-05 -mode:cw is:confirmed`. All fields of ADIF 3.1.6 can be shown
-and changed, and you can add fields of your own. A field can be changed in many contacts in one step, and that can be taken back.
+The search knows every field: `band:20m,40m date>=2026-05 -mode:cw is:confirmed`. `OR` between two parts takes either of them.
+**Change several** changes a field in many contacts in one step, fills in country, zones or distance, and marks cards as sent.
+**Undo** takes it back.
 
 ![Statistics by band, mode, country, year and hour](statistics)
 
 ## Files
 
-- Import and export as ADIF, with all fields, also those the app does not show. Contacts that are there already are left out.
-- Files for POTA, SOTA and WWFF, Cabrillo for [contests](contests.html), and ADIF as XML
+- Reads ADIF, ADX and tables (CSV). Before anything is saved, the app shows what is in the file and what is new.
+- For contacts that are there already you choose: fill in what is missing, leave them out, take those of the file, or add them again.
+- Writes ADIF, ADIF as XML and tables, always with all fields, files for POTA, SOTA and WWFF, and Cabrillo for [contests](contests.html)
 - Backups, also by themselves every day
 - Labels for QSL cards, in the order of a bureau
 
 Every contact is on the disk before the fields are empty again. The files are open and
 [described](https://github.com/perfect-sdr/perfect-sdr/blob/main/docs/storage.md).
+
+## Together with other programs
+
+WSJT-X, JTDX, JTAlert, MSHV and N1MM can send their contacts straight into this logbook. They are there the moment you log
+them in the other program. The other way round, contacts you log here can go on to other programs, as messages like those of N1MM or as ADIF.
 
 More: [Online logs](online-logs.html), [Awards](awards.html), [QSL cards](qsl-cards.html), [Sync between devices](sync.html).
 Step by step: [Import and export contacts](../guides/import-contacts.html).

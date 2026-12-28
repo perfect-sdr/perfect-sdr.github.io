@@ -78,7 +78,7 @@ Over a USB or serial cable, without another program. This list is made from the 
 |---|---|
 | Contacts from other programs | WSJT-X, JTDX, JTAlert, MSHV, N1MM Logger+ |
 | Files | ADIF, ADIF as XML, Cabrillo, POTA, SOTA, WWFF |
-| Online logs | LoTW, eQSL, QRZ, Club Log, HRDLog, Wavelog, Cloudlog, HamQTH |
+| Online logs | LoTW, eQSL, QRZ, Club Log, HRDLog, Wavelog, Cloudlog, HamQTH, QRZCQ |
 | Callsign lookup | HamQTH, QRZ |
 | Spots | DX Spider, CC Cluster, AR-Cluster, Parks on the Air, PSK Reporter |
 | Assistants | Claude and others that speak MCP |

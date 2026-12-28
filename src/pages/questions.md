@@ -83,7 +83,7 @@ Yes. Contacts you log in WSJT-X, JTDX, JTAlert, MSHV or N1MM can appear in the l
 [reads and sends it itself](features/ft8.html).
 
 ### Does it send to LoTW, QRZ and Club Log?
-Yes, also to eQSL, HRDLog, HamQTH, Wavelog and Cloudlog, and it fetches confirmations. See [Online logs](features/online-logs.html).
+Yes, also to eQSL, HRDLog, HamQTH, QRZCQ, Wavelog and Cloudlog, and it fetches confirmations. See [Online logs](features/online-logs.html).
 
 ### Can I use several callsigns?
 Yes. Each has its own locator, power, antenna and online logs.

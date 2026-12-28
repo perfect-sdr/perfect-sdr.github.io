@@ -17,10 +17,8 @@ LoTW is the most work, because the ARRL checks who you are. The others need only
 
 ### 2. Connect it
 
-![The online logs](online-logs)
-
-1. Open Settings, Online logs and choose LoTW.
-2. Type the name of the station location as **TQSL station location**.
+1. Open **Online logs**, choose LoTW and press **Set up**.
+2. The app finds the station location that has your callsign and locator. If you want one for all contacts, choose it as **TQSL station location**.
 3. To fetch confirmations, enter name and password of the LoTW website.
 4. Switch on **Send new contacts to LoTW** and **Fetch confirmations from LoTW**.
 
@@ -36,10 +34,18 @@ Contacts from before wait until you press **Send all**. LoTW takes some minutes 
 | HRDLog | The upload code, which it sent you by mail |
 | Wavelog, Cloudlog | The address of your server, an API key with the right to write, and the station ID |
 | HamQTH | An API key with the right to change your log |
+| QRZCQ | An API key, and your main callsign there if it is another one |
 
-Choose the service, fill in the fields, and switch on what it shall do.
+Choose the service, press **Set up** or **Account**, fill in the fields, and switch on what it shall do.
+
+![Online logs: what is still to be sent to QRZ](online-logs)
+
+## Look for gaps
+
+**Only there** and **Compare** fetch your whole log from LoTW, eQSL, QRZ or Wavelog and list contacts that your logbook does not have. The app says
+what differs if a similar one is there. **Add all** takes them in.
 
 ## If something is refused
 
-The page says why, for the whole access or for a single contact. After a refused access the app stops asking until you change it or press **Try again**,
+The list **Refused** says why. After a refused access the app stops asking until you change it or press **Try again**,
 because some services lock out programs that keep asking. A contact that a service does not want is sent again once you have corrected it.

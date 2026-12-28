@@ -16,6 +16,29 @@ makes this computer a station.
 - Voice, Morse code, FT8 and other digital modes can be sent, once somebody at the station has allowed that by hand. The power goes
   off by itself when the connection breaks
 
+## Several people and radios
+
+- Up to 16 devices use a radio at the same time, each with its own frequency and mode inside the band the radio receives. One of them moves the
+  band, and another one can take that over.
+- A station serves all its radios at once, also those plugged in later.
+- With **Manage**, the owner lets others in, each with a code of their own, and chooses who may move the band, use the recordings and transmit.
+
+## Recording at the station
+
+Under **Recordings** choose the station instead of this device. It then records by itself, also while no app is connected:
+
+- **Record what I hear** goes on until you stop it, also after you close the app.
+- **Plan a recording** repeats it daily or weekly, with several frequencies at once.
+- **Satellites** records each pass of the ones you choose and follows their Doppler shift.
+- **Only when somebody talks** leaves out silence.
+
+Play the files from the app or download them. You choose the disk and how much space they may take.
+
+## Looking after it
+
+`perfect-sdr-station --install` lets it start with the computer, on Linux, macOS and Windows. The owner updates it and starts it again from the app.
+Plug a screen into the computer, and the app opens there by itself.
+
 ## From outside
 
 | Way | What it needs |

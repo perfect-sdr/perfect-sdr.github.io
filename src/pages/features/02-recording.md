@@ -24,3 +24,5 @@ Recording, or switched off.
 
 Enter date, start and length, frequency and mode. The recording can repeat every day or every week. Passes of satellites
 are [recorded by themselves](satellites.html) if you tick them.
+
+A [remote station](remote.html) records by itself, also while no app is connected.

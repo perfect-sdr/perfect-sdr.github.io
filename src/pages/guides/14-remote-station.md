@@ -31,15 +31,21 @@ The page **Remote access** shows the steps for each way. At home, or with one of
 
         sudo apt install ./perfect-sdr-*-linux-aarch64.deb
 
-2. Plug in the stick and start the station:
+2. Plug in the stick and set up the station. From then on it starts with the computer:
 
-        perfect-sdr-station --tailscale
+        sudo perfect-sdr-station --install --tailscale
 
-3. Open the address it prints and sign in. Write down the password it shows.
+3. Write down the password it shows. For Tailscale, open the page that stands in `journalctl -u perfect-sdr-station` and sign in.
 4. Go on with step 3 above, on the phone.
 
-How to let it start by itself and use a transceiver is in the
+If you plug a screen into the Raspberry Pi, the app opens there. How to use a transceiver is in the
 [description of the remote station](https://github.com/perfect-sdr/perfect-sdr/blob/main/docs/remote-station.md).
+
+## Let others use it
+
+1. In Settings, Remote access, press **Manage** beside your station.
+2. Type a name and press **Add**. The person gets a code and types it where the app asks for the password.
+3. Choose what they may do: move the band, use the recordings, transmit.
 
 ## How much data
 
