@@ -12,19 +12,19 @@ about: Control an Icom, Kenwood, Yaesu, Elecraft or Xiegu, and use it together w
 
 ## 2. Set it up in the app
 
-![Settings of the transceiver](transceiver-settings)
+![Connections: the ways, the models, and what to set in the radio](transceiver-settings)
 
-1. Open Settings, Transceiver and choose the way: USB or serial cable, the network, Icom network, rigctld or flrig.
+1. Open **Transceiver** and there **Connections**. Choose the way: USB or serial cable, the network, Icom network, Hamlib or flrig.
 2. Choose the model. If yours is not there, choose the most similar one of the same maker.
-3. Choose the port. Radios with two ports use the first one for control in most cases.
+3. Choose the port. Radios with two ports use the first one for control in most cases. **Find my radio** tries them all.
 4. Leave the speed as it is, or set it as in the menu of the radio.
-5. Connect. The frequency of the radio appears.
+5. Press **Connect**. The frequency of the radio appears on the page **Radio**. Below the model stands what to set in the radio's own menu.
 
 Connecting never changes what the radio is tuned to.
 
 ## 3. Use it
 
-The panel is on the Listen screen under **More**, **Transceiver**. **Follow transceiver** ties the radio and the receiver in the app together, in
+The **Transceiver** screen has everything your model can do. **Follow transceiver** ties the radio and the receiver in the app together, in
 one direction or in both. The logbook then has the right frequency and mode without typing.
 
 ## 4. Send with it
@@ -43,4 +43,5 @@ one direction or in both. The logbook then has the right frequency and mode with
 | It answers and stops again | Switch off the energy saving of the USB port, or use another cable. Strong signals from your antenna can also break USB |
 | Icom does not answer | Is the CI-V address in its menu a different one than usual? Enter it |
 
-To use the radio from two programs, let `rigctld` or flrig have the cable and connect both programs to that.
+To use the radio from WSJT-X or a logger at the same time, open the page **Programs** and switch on **Hamlib (rigctld)**. In the other program choose the rig
+Hamlib NET rigctl.

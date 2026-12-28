@@ -32,7 +32,13 @@ Under **Recordings** choose the station instead of this device. It then records 
 - **Satellites** records each pass of the ones you choose and follows their Doppler shift.
 - **Only when somebody talks** leaves out silence.
 
+Going back in time, scanning and measuring work at the station too.
+
 Play the files from the app or download them. You choose the disk and how much space they may take.
+
+## For everybody
+
+A station can also have a [page for everybody](public-page.html), where people listen in the browser.
 
 ## Looking after it
 

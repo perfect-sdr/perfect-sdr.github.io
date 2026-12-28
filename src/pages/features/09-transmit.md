@@ -25,5 +25,12 @@ are sent from their own places in the app.
 **Send on** chooses the shift of a repeater or another frequency. Through a satellite the app adds the Doppler shift and the other
 sideband.
 
+## Morse keys
+
+A WinKeyer on a serial port or in the network sends Morse code, with speed, paddle and sidetone set in the app. Or a serial line keys the
+transmitter, for Morse code and for RTTY.
+
+## Before you start
+
 You need an amateur radio license that is valid where you are. Pluto and HackRF are weak transmitters without filters: use a
 filter for the band, also in front of an amplifier.

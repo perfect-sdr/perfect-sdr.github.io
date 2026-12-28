@@ -12,7 +12,7 @@ modules in the settings.
 ## Windows
 
 Every part, such as a waterfall, the satellite map or the receiver, can be taken out into a window of its own, for example on a second
-monitor. Arrangements can be saved under a name.
+monitor. Arrangements can be saved under a name. Distances are in kilometers or miles.
 
 ## Themes
 

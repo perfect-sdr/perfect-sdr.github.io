@@ -24,8 +24,8 @@ to a repeater on 2 m with another radio.
 ## Tuning
 
 - Click in the spectrum or the waterfall, type a frequency in MHz, or turn the mouse wheel over a single digit
-- Buttons for the ham bands and for FM, airband, marine, weather, ISS, ISM and time signals
-- Memories in groups, with name, mode and filter
+- [Buttons for the ham bands](bands.html), and for FM, airband, marine, weather, ISS, ISM and time signals
+- [Memories](bands.html#memories) in folders
 - Steps from 0.1 kHz for SSB and CW to 25 kHz
 - Ctrl+K finds any function, setting, band or memory by its name, and takes a frequency too
 

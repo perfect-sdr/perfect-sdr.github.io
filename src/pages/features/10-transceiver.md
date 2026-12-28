@@ -1,26 +1,43 @@
 title: Transceiver control
 about: Control Icom, Kenwood, Yaesu, Elecraft, Xiegu and other radios over USB, serial or the network.
 
-![The transceiver panel with frequency, meters and controls](transceiver)
+![The Transceiver screen with an IC-7300: frequency, meters, tuning bars, modes and bands](transceiver)
 
-More than {count} models work with nothing but a cable; the [list of radios](../radios.html#transceivers) names them.
+More than {count} models work with nothing but a cable; the [list of radios](../radios.html#transceivers) names them. A **made-up radio** is there to
+try everything without one.
 
-## What it controls
+## The radio on the screen
 
-- Both frequencies, mode, split, RIT and XIT
-- Meters for signal, power, SWR and ALC
-- Volume, RF gain, squelch, power, microphone, filter, AGC, noise reduction, blanker, notch, preamplifier and attenuator
-- Antenna tuner, VOX, compressor and the Morse keyer
-- Commands from the manual of the radio, kept as macros
+- Every digit of the frequency turns with the mouse wheel. Two fine bars, and a bar for each band
+- Meters for signal, power, SWR, ALC, compression, voltage and current, with their peak
+- A button, list or slider for everything your model can do: split, RIT and XIT, filter, AGC, noise reduction, notch, preamplifier, antenna tuner, VOX,
+  Morse keyer and more
+- **Change this page** arranges them and makes buttons of your own, for each model separately
+- **Menu** changes the settings in the radio's own menu, by name for the IC-7300, FT-991A, FTDX10 and TS-590SG, by number for many others
 
-The app shows what your model has, and leaves out the rest.
+## Macros
+
+![Macros, and the command tester](transceiver-macros)
+
+A macro does several things with one press, one step in each line: a mode, a frequency, any control, a command from the manual, a pause or
+Morse code. A snapshot keeps how the whole radio is set. The command tester shows every byte that goes to the radio and comes back.
+
+## Several radios
+
+**Connections** keeps as many radios as you like, and several can be connected at the same time. One can lead and the others follow, with a
+distance between them for a transverter. **Find my radio** tries every serial port and speed.
+
+## Other programs
+
+Under **Programs** WSJT-X, a logger and others use the radio through the app, several at the same time, so nobody fights over the port. The app
+speaks as Hamlib's `rigctld`, as Ham Radio Deluxe or as a Kenwood, and in lines of JSON for scripts. All of it is off at first.
 
 ## Together with an SDR
 
 **Follow transceiver** keeps the radio and the receiver in the app on the same frequency. Turn the knob and the app
 goes along, click in the waterfall and the radio does, or both.
 
-**Spectrum of the transceiver** takes over the spectrum that newer Icoms and the Kenwood TS-890S draw on their own screen, and shows it as a
+**Spectrum of the transceiver** takes over the spectrum that newer Icoms and Kenwoods draw on their own screen, and shows it as a
 waterfall in the app, without an SDR.
 
 ## Ways to connect
@@ -30,4 +47,4 @@ waterfall in the app, without an SDR.
 - Icom network: IC-705, IC-7610, IC-9700, IC-905 and others with network control
 - Hamlib's `rigctld`, flrig, and OmniRig on Windows
 
-Step by step: [Connect a transceiver](../guides/transceiver.html).
+Step by step: [Connect a transceiver](../guides/transceiver.html). See also [Bands and memories](bands.html).

@@ -62,14 +62,23 @@ Over a USB or serial cable, without another program. This list is made from the 
 | flrig | What flrig supports |
 | OmniRig | What OmniRig supports, on Windows |
 
+## Handheld radios
+
+The Baofeng UV-5R and radios of the same kind can be [programmed over their cable](features/handhelds.html).
+
 ## Rotators
 
 | Controller | How |
 |---|---|
 | Yaesu GS-232A, GS-232B, and those that imitate them | Serial cable, or a serial port on the network |
-| EasyComm I, II, III, which many homemade ones use | Serial cable, or a serial port on the network |
-| SPID Rot2Prog, MD-01 | Serial cable, or a serial port on the network |
-| Green Heron and what else Hamlib knows | `rotctld` |
+| EasyComm I, II, III, which many homemade ones use | The same |
+| SPID Rot1Prog, Rot2Prog, MD-01 | The same |
+| Hy-Gain DCU-1, Rotor-EZ | The same |
+| Green Heron RT-20, RT-21 | The same |
+| M2 RC2800, Prosistel, Radant | The same |
+| Rotators plugged into a Yaesu transceiver | Through the transceiver |
+| A rotator at a [remote station](features/remote.html) | Through the station |
+| What else Hamlib knows | `rotctld` |
 | What PstRotator knows | PstRotator with its UDP control |
 
 ## Programs and services
@@ -79,7 +88,7 @@ Over a USB or serial cable, without another program. This list is made from the 
 | Contacts from other programs | WSJT-X, JTDX, JTAlert, MSHV, N1MM Logger+ |
 | Files | ADIF, ADIF as XML, Cabrillo, POTA, SOTA, WWFF |
 | Online logs | LoTW, eQSL, QRZ, Club Log, HRDLog, Wavelog, Cloudlog, HamQTH, QRZCQ |
-| Callsign lookup | HamQTH, QRZ |
+| Callsign lookup | HamQTH, QRZ.com, QRZCQ, HamCall.net, callook.info |
 | Spots | DX Spider, CC Cluster, AR-Cluster, Parks on the Air, PSK Reporter |
 | Assistants | Claude and others that speak MCP |
 

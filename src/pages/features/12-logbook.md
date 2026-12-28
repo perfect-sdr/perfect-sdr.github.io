@@ -12,6 +12,7 @@ about: A table with any field you like, everything about a station at a glance, 
 - Contacts through a satellite are kept with both frequencies.
 - FT8 contacts are logged by themselves.
 - Several own callsigns, each with its locator, power and antenna.
+- **Several logbooks**, such as one for a club or an expedition.
 - Under **New contacts** you choose what every contact gets by itself: country and zones, your radio and antenna, or solar flux and
   K index of the moment.
 
@@ -38,6 +39,7 @@ Computers and tablets show all of this on the same screen. On a phone it is on t
 The search knows every field: `band:20m,40m date>=2026-05 -mode:cw is:confirmed`. `OR` between two parts takes either of them.
 **Change several** changes a field in many contacts in one step, fills in country, zones or distance, and marks cards as sent.
 **Undo** takes it back.
+The map of the contacts can be saved for Google Earth and other maps (KML, GeoJSON).
 
 ![Statistics by band, mode, country, year and hour](statistics)
 

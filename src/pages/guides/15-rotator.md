@@ -2,14 +2,13 @@ title: Follow a satellite with the antenna
 about: Connect a rotator, tell the app its ends, and let it track a pass.
 short: Track with a rotator
 
-**You need:** a rotator with a controller for Yaesu GS-232A or B, EasyComm or SPID Rot2Prog, or one that Hamlib or PstRotator
-knows.
+**You need:** a rotator with one of the controllers in the [list](../radios.html#rotators), or one that Hamlib or PstRotator knows.
 
 ## 1. Connect it
 
 1. Open Settings, Antenna rotator.
 2. Choose the type and the port or address, and the speed of the port.
-3. For Hamlib, start its server first, for example for a Green Heron RT-21:
+3. For Hamlib, start its server first with the number of your controller, for example:
 
         rotctld -m 405 -r /dev/ttyUSB0
 
@@ -20,12 +19,12 @@ beyond these ends, and uses the overlap and elevations above 90° to avoid a ful
 
 ## 3. Try it by hand
 
-Open **Satellites** and press **Antenna**. Turn a few degrees to each side and look at the antenna: do the direction and the
+Open **Rotator**. Turn a few degrees to each side and look at the antenna: do the direction and the
 cables fit? **Stop** ends every movement.
 
-![Antenna on the Satellites screen](rotator)
+![The Rotator screen](rotator)
 
 ## 4. Follow
 
-Choose a satellite and switch on **Follow the satellite**. The antenna goes to where it rises three minutes before and stays on it until it sets.
+Open **Satellites**, choose a satellite, press **Antenna** and switch on **Follow the satellite**. The antenna goes to where it rises three minutes before and stays on it until it sets.
 It is off again after the next start of the app.

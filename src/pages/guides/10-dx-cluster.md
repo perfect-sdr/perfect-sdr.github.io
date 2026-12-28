@@ -8,11 +8,13 @@ about: See who is on the air, filter what is new for you, and be told about rare
 ![DX spots](dx-spots)
 
 1. Open **DX spots**.
-2. Switch on **DX cluster**. Under **Node and commands** you can choose another node.
+2. Switch on **DX cluster**. Under **Nodes, signing in and commands** you can choose other nodes, also several.
 3. Switch on **POTA spots** if you like parks.
 4. **Skimmer spots** adds what automatic receivers hear. That is a lot: use it with filters.
 
 ## 2. Show only what is useful
+
+With **Own filters** you keep such a choice under a name.
 
 - **Band:** one band, or as received, which goes along with your radio.
 - **Mode:** voice, CW, FT8 and FT4, or other data.
@@ -28,8 +30,8 @@ A spot says that somebody else hears the station, maybe on another continent. "H
 
 ## 4. Be told
 
-**Alarm** takes callsigns and references: `3Y*` is every callsign that begins with 3Y, `DE-0001` a park. **Alarm for new countries** tells you
-about each country that is not in your log.
+Press **Alarms** and make one: `3Y*` is every callsign that begins with 3Y, `DE-0001` a park. Another one can tell you about each country that is
+not in your log. Choose how it tells you: a message, a sound, a voice or an e-mail.
 
 ## 5. Help the others
 

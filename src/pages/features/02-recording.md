@@ -26,3 +26,5 @@ Enter date, start and length, frequency and mode. The recording can repeat every
 are [recorded by themselves](satellites.html) if you tick them.
 
 A [remote station](remote.html) records by itself, also while no app is connected.
+
+With **Record contacts** the app records the sound while you write a contact down, and the contact gets a button to play it.

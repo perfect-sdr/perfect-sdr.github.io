@@ -20,6 +20,7 @@ as a PNG file when it ends, also while another screen is open and on every conne
 - Slant, a wrong frequency of up to 200 Hz and gaps in the network are corrected.
 - Volume, squelch and noise reduction do not affect the picture.
 
-To send, choose a JPEG or PNG file or a saved picture. It is cut to the size of the mode, and your callsign is written at its top.
+To send, choose a JPEG or PNG file or a saved picture. It is cut to the size of the mode, and your callsign is written at its top. **Templates** put
+words, frames and the picture you received into one for CQ, a report or the goodbye.
 
 Step by step: [Receive pictures from the ISS](../guides/iss-sstv.html).
