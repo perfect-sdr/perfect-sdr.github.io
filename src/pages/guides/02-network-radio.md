@@ -53,4 +53,4 @@ sudo systemctl enable --now rtl_tcp
 - `usb_claim_interface error` means that something else on the Raspberry Pi uses the stick.
 - On a Mac, iPhone or iPad, allow the app to find devices in the local network when it asks.
 
-No stick at all? **Public radios**, beside **Add radio**, lists radios that people share on the internet.
+No stick at all? **Public radios**, beside **Add radio**, lists radios that people share on the internet, also by [what you want to hear](../radios.html#public-radios).

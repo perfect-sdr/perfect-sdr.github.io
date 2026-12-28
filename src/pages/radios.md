@@ -35,6 +35,20 @@ On all systems, also Android, iPad and iPhone.
 | SunSDR and others behind a program with TCI, such as ExpertSDR3 | `tci://host:50001`, receiving only |
 | A [remote station](features/remote.html) of Perfect SDR | `station://host:7388` |
 
+### Public radios
+
+**Public radios**, beside Add radio, lists the SpyServer and KiwiSDR receivers that people share, with place, antenna, range, reception and free
+places. Choose what you want to hear, and the ones that suit it best come first. **Connect** opens the right screen on the right frequency.
+
+| Tab | Where it begins |
+|---|---|
+| QO-100 | The dish of somebody else, on the Morse beacon of the satellite |
+| DX spots | Shortwave radios to hear the stations of the spots with |
+| FT8 | 14.074 MHz while it is day at the radio, 7.074 MHz at night |
+| SSTV | 14.230 MHz, radios with daylight first |
+| Weather | 137.9 MHz, the radio with the next good pass of a Meteor satellite first |
+| Digital | RTTY of the German weather service, or Morse code where that is out of reach |
+
 WebSDR and OpenWebRX are web pages for a browser and cannot be added.
 
 ## Transceivers

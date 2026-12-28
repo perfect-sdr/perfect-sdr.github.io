@@ -5,10 +5,24 @@ A program without a window, `perfect-sdr-station`, runs beside the radio, for ex
 tablet or phone tunes the radio and gets sound and waterfall. If the app itself already runs beside the radio, the
 switch **Share this radio** does the same.
 
-All of it is on one page in the settings, **Remote access**: your stations, the ways from outside with their steps, and the switch that
-makes this computer a station.
+## The Stations screen
 
-![The page Remote access: stations and the ways from outside](remote)
+![Stations: the steps to a new station](stations)
+
+Stations in your network, and in your Tailscale or NetBird, appear by themselves. For a new one, press **Add a station** and say which computer is
+beside the radio and how the radio is connected. The app shows the steps, with the line to copy.
+
+Of your own station you see:
+
+- **Overview**: how well the line carries, updates and starting it again
+- **Receivers**: everything plugged in there. Switch on what the station uses, and leave out what another program needs
+- **People**: who may use it, each with a code of their own, and what they may do
+- **[Public page](public-page.html)**: whether it is on and who listens
+- **Journal**: what the station has written down
+
+The switch that makes this computer a station is in Settings, **Remote access**. That page also has the ways from outside with their steps.
+
+## What it can do
 
 - Works with SDRs on USB, with network radios, and with a transceiver and its sound card
 - Encrypted, with a password that is never sent
@@ -21,7 +35,7 @@ makes this computer a station.
 The [Transceiver screen](transceiver.html) shows it like one beside the computer: buttons, sliders, meters, the second frequency, split, commands and
 macros. Whoever moves the band of the radio also uses its controls, and the others see them.
 
-The page Remote access shows how long the way to the station and back takes, and how much goes through it in a second. The copy button beside a
+Below the name of a station stands how long the way there and back takes, and how much goes through it in a second. The copy button beside a
 station gives its address and password for another device of yours.
 
 ## Several people and radios
@@ -29,7 +43,7 @@ station gives its address and password for another device of yours.
 - Up to 16 devices use a radio at the same time, each with its own frequency and mode inside the band the radio receives. One of them moves the
   band, and another one can take that over.
 - A station serves all its radios at once, also those plugged in later.
-- With **Manage**, the owner lets others in, each with a code of their own, and chooses who may move the band, use the recordings and transmit.
+- Under **People**, the owner lets others in, and chooses who may move the band, use the recordings and transmit.
 
 ## Recording at the station
 

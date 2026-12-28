@@ -20,7 +20,15 @@ as a PNG file when it ends, also while another screen is open and on every conne
 - Slant, a wrong frequency of up to 200 Hz and gaps in the network are corrected.
 - Volume, squelch and noise reduction do not affect the picture.
 
-To send, choose a JPEG or PNG file or a saved picture. It is cut to the size of the mode, and your callsign is written at its top. **Templates** put
+## Receive and Transmit
+
+Beside the signal are two tabs. While one is open, the other says how far a picture is that arrives or leaves.
+
+To send, open **Transmit** and choose a template or a JPEG or PNG file. Or open a saved picture under **Receive** and choose **Send this picture**.
+
+![Transmit: a template with the callsign, ready to send](sstv-transmit)
+
+The picture is cut to the size of the mode, and your callsign is written at its top. **Templates** put
 words, frames and the picture you received into one for CQ, a report or the goodbye.
 
 Step by step: [Receive pictures from the ISS](../guides/iss-sstv.html).

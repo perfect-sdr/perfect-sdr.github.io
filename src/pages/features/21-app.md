@@ -16,8 +16,10 @@ monitor. Arrangements can be saved under a name. Distances are in kilometers or 
 
 ## Themes
 
-Graphite, Night station, Space postcard, and Amber and walnut come with the app. A theme is a small text file; the app shows
+Graphite, White, Night station, Space postcard, and Amber and walnut come with the app. A theme is a small text file; the app shows
 each change as soon as you save it. [How to write one](https://github.com/perfect-sdr/perfect-sdr/blob/main/themes/README.md)
+
+![The theme White](theme-white)
 
 ## Languages and screen readers
 

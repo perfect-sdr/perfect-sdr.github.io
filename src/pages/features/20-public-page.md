@@ -14,7 +14,13 @@ an app and without a password. An old PC, a mini PC or a Raspberry Pi with a rec
 - Recording, and links that lead to a frequency
 - The bands you choose, and what visitors should know about your station, with a logo
 
-It is off until you switch it on: open Settings, Remote access, press **Manage** beside your station and then **Public page**. The page and your own
+It is off until you switch it on: open **Stations**, choose yours, and then **Public page**. Choose a band under **What can be heard**,
+write what visitors should know under **About the station**, and press **Switch on**. At the top you see whether the page is on, who can reach it, its
+address, and how many listen.
+
+![The public page of a station in the app: what is on, and who listens](stations-public)
+
+The page and your own
 access have separate ports, so the page can be public while the station itself stays inside your network.
 
 ## You and your visitors

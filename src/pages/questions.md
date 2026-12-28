@@ -17,8 +17,8 @@ Not for the program. To receive, most countries want no license, but what you ma
 you need an amateur radio license that is valid where you are.
 
 ### Can I try it without a radio?
-Yes. Choose sample signals at the first start. The app then makes up signals, also for FT8 and SSTV. You can also listen with a public
-radio on the internet.
+Yes. Choose sample signals at the first start. The app then makes up signals, also for FT8 and SSTV. You can also listen with a [public
+radio](radios.html#public-radios) on the internet.
 
 ### Does it need the internet?
 No. It loads orbits, spots, propagation data and callsign lookups if there is a connection. Without one, receiving, logging, FT8 and all
