@@ -21,7 +21,7 @@ each change as soon as you save it. [How to write one](https://github.com/perfec
 
 ## Languages and screen readers
 
-The app speaks English, German and Turkish. Everything can be reached with the keyboard, and Narrator, NVDA, VoiceOver, TalkBack and Orca
+The app speaks English, German and Turkish. Everything can be reached with the keyboard, with [keys of your own](transceiver.html#own-keys-and-tuning-knobs), and Narrator, NVDA, VoiceOver, TalkBack and Orca
 get the names and values.
 
 ## Help inside the app

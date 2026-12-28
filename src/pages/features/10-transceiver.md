@@ -22,6 +22,15 @@ try everything without one.
 A macro does several things with one press, one step in each line: a mode, a frequency, any control, a command from the manual, a pause or
 Morse code. A snapshot keeps how the whole radio is set. The command tester shows every byte that goes to the radio and comes back.
 
+## Own keys and tuning knobs
+
+- Settings, **Keyboard** lists every key. Any function, a macro, a digit of the frequency or push to talk can have a key of its own. The list
+  can be saved as a file and brought to another computer
+- The mouse wheel tunes by a step for each kind of mode: with Shift twice as far, with Ctrl five times
+- Settings, **Knobs and pads** uses a Griffin PowerMate, Contour ShuttleXpress or ShuttlePro, FlexControl, or any MIDI controller. Press
+  **Learn**, turn or press something on it, and choose what it does. On Linux a wheel on USB needs a rule first, see the
+  [README](https://github.com/perfect-sdr/perfect-sdr#own-keys-mouse-wheel-and-tuning-knobs)
+
 ## Several radios
 
 **Connections** keeps as many radios as you like, and several can be connected at the same time. One can lead and the others follow, with a
