@@ -1,19 +1,24 @@
 title: Transceiver control
 about: Control Icom, Kenwood, Yaesu, Elecraft, Xiegu and other radios over USB, serial or the network.
 
-![The Transceiver screen with an IC-7300: frequency, meters, tuning bars, modes and bands](transceiver)
+![Transceiver: one card for each of your radios](transceiver-radios)
+
+The screen begins with your radios. **Add a radio** asks three things: which radio it is, how it reaches the computer, and where the cable is.
+Press a radio to open it. Its page has **Operate**, **Macros**, **Tools** and **Menu of the radio**, and **Set up** at the upper right.
 
 More than {count} models work with nothing but a cable; the [list of radios](../radios.html#transceivers) names them. A **made-up radio** is there to
 try everything without one.
 
-## The radio on the screen
+## Operate
+
+![Operate with an IC-7300: frequency, meters, tuning bars, modes and bands](transceiver)
 
 - Every digit of the frequency turns with the mouse wheel. Two fine bars, and a bar for each band
 - Meters for signal, power, SWR, ALC, compression, voltage and current, with their peak
 - A button, list or slider for everything your model can do: split, RIT and XIT, filter, AGC, noise reduction, notch, preamplifier, antenna tuner, VOX,
   Morse keyer and more
 - **Change this page** arranges them and makes buttons of your own, for each model separately
-- **Menu** changes the settings in the radio's own menu, by name for the IC-7300, FT-991A, FTDX10 and TS-590SG, by number for many others
+- **Menu of the radio** changes the settings in the radio's own menu, by name for the IC-7300, FT-991A, FTDX10 and TS-590SG, by number for many others
 
 ## Macros
 
@@ -50,12 +55,12 @@ Everything that transmits needs **Allow transmitting**.
 
 ## Several radios
 
-**Connections** keeps as many radios as you like, and several can be connected at the same time. One can lead and the others follow, with a
-distance between them for a transverter. **Find my radio** tries every serial port and speed.
+The first page keeps as many radios as you like, and several can be connected at the same time. One can lead and the others follow, with a
+distance between them for a transverter.
 
 ## Other programs
 
-Under **Programs** WSJT-X, a logger and others use the radio through the app, several at the same time, so nobody fights over the port. The app
+Under **Set up**, **Other programs**, WSJT-X, a logger and others use the radio through the app, several at the same time, so nobody fights over the port. The app
 speaks as Hamlib's `rigctld`, as Ham Radio Deluxe or as a Kenwood, and in lines of JSON for scripts. All of it is off at first.
 
 ## Together with an SDR
@@ -72,5 +77,7 @@ waterfall in the app, without an SDR.
 - Network: radios with a network port of their own, and every serial port that is offered on the network, for example by `ser2net`
 - Icom network: IC-705, IC-7610, IC-9700, IC-905 and others with network control
 - Hamlib's `rigctld`, flrig, and OmniRig on Windows
+- A [remote station](remote.html) that has the radio
+- (tr)uSDX with firmware 2.00u or newer: commands and sound over its one USB cable, without a sound card
 
 Step by step: [Connect a transceiver](../guides/transceiver.html). See also [Bands and memories](bands.html).

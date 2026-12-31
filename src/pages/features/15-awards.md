@@ -1,7 +1,10 @@
 title: Awards and callbook
 about: 41 awards from DXCC to POTA counted from your logbook, and callsign lookup.
 
-![Awards: the countries of the DXCC that are confirmed, worked and missing](awards)
+![Awards: what you have, what you are close to, and what to do next](awards)
+
+The screen begins with three answers: which awards you have reached, which ones you are close to, and what to do next, such as asking
+for the confirmations that are still out. Below are all awards with how far you are.
 
 ## Awards
 
@@ -16,22 +19,37 @@ about: 41 awards from DXCC to POTA counted from your logbook, and callsign looku
 | eQSL | eDX100, eGrid, ePFX300, eWAS, eZ40 |
 | Outdoors | IOTA, POTA hunter and activator, SOTA chaser and activator, WWFF hunter and activator |
 
-For each one there are totals by mode and band, the list, the contacts, a matrix and a map. You choose which confirmations count, and which years.
+## One award
+
+![DXCC: from worked to confirmed and granted, and the countries](awards-one)
+
+An award shows the way of its countries, zones or parks from worked to confirmed and granted. Press a step to see only those, and a line
+to see its contacts and on which bands you have it. **Contacts**, **Map** and **By band and mode** show the same award in other ways. You choose which
+confirmations count, and which years.
 
 ![The matrix: what is worked and confirmed on each band and in each mode](awards-matrix)
 
 - Mark contacts as submitted or granted.
 - Save as CSV, text, Excel, PDF, ADIF or Cabrillo, or print.
-- **Countries** lists all countries of the DXCC, also the deleted ones, with prefixes, zones and what you have of them.
-- **Own awards** makes one in a form. An award is a small text file, and can be
+- **Country list** has all countries of the DXCC, also the deleted ones, with prefixes, zones and what you have of them.
+- **Set up** has your own awards. An award is a small text file, and can be
   [shared](https://github.com/perfect-sdr/perfect-sdr/blob/main/crates/entity/awards/README.md).
+
+## Contact guide
+
+![Contact guide: when a contact counts](contact-guide)
+
+**Contact guide** beside **My awards** is for beginners. It says when a contact counts, and what to say, wait for and do in each kind of
+contact: voice, a repeater, FT8, Morse code, a park, a summit, a satellite, QO-100, SSTV and a contest.
 
 ## What is new
 
-While you log, on [DX spots](dx-spots.html) and in FT8 the app says what a contact would bring: a new country, zone, grid or prefix, at all,
+While you log, on [DX spots](dx-spots.html) and in [FT8](ft8.html) the app says what a contact would bring: a new country, zone, grid or prefix, at all,
 on the band or in the mode.
 
 ## Callbook
+
+**Look up a callsign** is at the top of this screen, and **Callbook** under **More** in the Logbook chooses the sources.
 
 Type a callsign to see its country, zones, distance and direction, without internet. For name, address and picture the app asks one source after the other,
 in the order you choose: your own logbook, HamQTH, QRZ.com, QRZCQ, HamCall.net and callook.info, or lists on your device. HamQTH and callook.info are free, others need an account.

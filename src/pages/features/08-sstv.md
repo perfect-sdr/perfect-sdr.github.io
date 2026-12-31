@@ -2,7 +2,9 @@ title: SSTV
 about: Receive and send pictures by radio, in 19 modes that are recognized by themselves.
 short: SSTV
 
-![SSTV: a picture that is being received, and the saved ones](sstv)
+![Pictures, SSTV: a picture that is being received, and the signal beside it](sstv)
+
+SSTV and [Weather](weather-satellites.html) are the two pages of **Pictures** in the menu.
 
 Tune to a station that sends pictures, for example the ISS on 145.800 MHz. The picture is drawn while it arrives and saved
 as a PNG file when it ends, also while another screen is open and on every connected radio.
@@ -30,5 +32,11 @@ To send, open **Transmit** and choose a template or a JPEG or PNG file. Or open 
 
 The picture is cut to the size of the mode, and your callsign is written at its top. **Templates** put
 words, frames and the picture you received into one for CQ, a report or the goodbye.
+
+## From a recording
+
+**Decode sound file** under **Receive** finds the pictures in a recording from anywhere, without a radio: one of another program, of a phone
+or from the internet, as WAV, MP3, FLAC, OGG, Opus, M4A or AIFF. The file is read much faster than it plays, and each picture in it is
+saved beside the received ones.
 
 Step by step: [Receive pictures from the ISS](../guides/iss-sstv.html).

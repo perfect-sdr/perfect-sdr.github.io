@@ -2,10 +2,23 @@ title: Morse code, RTTY, PSK and APRS
 about: Decoders for Morse code, more than 60 digital modes, packet radio and APRS, and sending text.
 short: Morse, RTTY, PSK, APRS
 
-![Digital: five PSK31 signals, the text of one of them, and the contact at the right](digital)
+![Typed chat: PSK31 signals on the waterfall, who is on the air, and the talk with one station](digital)
 
-The **Digital** screen reads and answers stations that send text as tones. Choose a mode at the left, one of its usual frequencies at the top, and
-click a signal in the waterfall. The click does not have to be exact: the decoder finds the middle and follows it.
+The **Digital** screen has everything that is sent as data instead of speech. Choose at the top what you want to do:
+
+| | |
+|---|---|
+| **Quick contacts** | [FT8 and FT4](ft8.html): short messages, and a contact that goes on by itself |
+| **Typed chat** | PSK31, RTTY, Olivia and many others: you type to each other |
+| **Morse code** | Read and sent as text |
+| **Positions** | APRS and packet radio: who is where, weather and messages |
+
+All four look the same. The waterfall shows the signals, **Who is on the air** lists every station that is heard, and beside it is the
+talk with the station you chose. Choose a usual frequency at the top and press a station in the list or a signal in the waterfall.
+The click does not have to be exact: the decoder finds the middle and follows it. The line at the bottom says whether your text goes
+on the air or into a recording, and **Change** switches that.
+
+[Propagation](propagation.html) is the second page of this screen.
 
 | Modes | |
 |---|---|
@@ -19,8 +32,9 @@ click a signal in the waterfall. The click does not have to be exact: the decode
 
 ## Reading
 
-- **Read the whole band** reads all signals of the mode in the 40 kHz around the receiver at the same time. The callsigns stand beside the
-  signals, with what a contact would bring.
+- All signals of the mode in the 40 kHz around the receiver are read at the same time. The callsigns stand beside the
+  signals, with what a contact would bring. **Only the chosen signal** in the menu of the list ends that.
+- **Stop** pauses reading, **Read** goes on at the same frequency.
 - Tabs read several modes at once, each with up to three stations.
 - **Read again** goes through the last minute once more, for what you missed.
 - **RSID** tells the mode of a station and offers to switch to it.
@@ -32,13 +46,13 @@ click a signal in the waterfall. The click does not have to be exact: the decode
 - The app says at once whether the station would be a new country, band or mode, and how far away it is.
 - **Macros** are ready texts on buttons and on F1 to F12. They fill in callsigns, name, report and time, and can log the contact or call again after
   some seconds.
-- **History** lists the stations heard. **Alarms** ring for words, callsigns or new countries.
+- **Earlier** lists the stations heard before. **Alarms** ring for words, callsigns or new countries.
 
-Text is sent by an SDR that can transmit, or by a [transceiver](transceiver.html). You can go on typing meanwhile. Without either, it goes into a recording.
+Text is sent by an SDR that can transmit, or by a [transceiver](transceiver.html). A (tr)uSDX with firmware 2.00u or newer needs no sound card: one USB cable carries its commands and its sound. You can go on typing meanwhile. Without either, it goes into a recording.
 
 ## Morse code
 
-On the Listen screen the app writes down the Morse code it hears while the receiver is in CW. It finds the speed by itself and copes with
+**Morse code** on this screen, and the Listen screen while the receiver is in CW, write down the Morse code they hear. The app finds the speed by itself and copes with
 uneven keying by hand. The newest letters are gray while they may still change.
 
 ## APRS
@@ -47,4 +61,6 @@ uneven keying by hand. The newest letters are gray while they may still change.
 your station, speed, weather and messages. With a radio that can transmit you can send messages, a status and your position.
 Step by step: [Receive APRS](../guides/aprs.html).
 
-[FT8 and FT4](ft8.html) and [SSTV](sstv.html) have screens of their own.
+
+
+[SSTV](sstv.html) has a screen of its own.

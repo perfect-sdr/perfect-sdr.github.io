@@ -4,7 +4,8 @@ about: Spectrum, waterfall, modes, filters and noise controls, with up to four r
 ![Listen: the receiver at the left, two radios in the middle, transmitter and log at the right](listen)
 
 Listen is the main screen. The receiver is at the left, spectrum and waterfall in the middle, and the transmitter with the log
-at the right, so that a contact can be heard, answered and logged in one place. Each part can be closed.
+at the right, so that a contact can be heard, answered and logged in one place. **View** switches each part on and off, also
+[Scan](scan.html), the [antenna](rotator.html) and the DX spots; the button with the three dots has the rest.
 
 ## Receiver
 

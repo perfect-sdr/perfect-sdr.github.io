@@ -5,7 +5,7 @@ about: Search a whole band for signals, measure them, and find out what they are
 
 ## Scan
 
-The Scan screen goes through more than a radio receives at once: a whole band, or your memories. It looks at all channels of 2 MHz
+**Scan** is in the **View** menu of [Listen](listen.html). It goes through more than a radio receives at once: a whole band, or your memories. It looks at all channels of 2 MHz
 at the same time, so a round through 2 m takes less than half a second and 70 cm about two seconds.
 
 - The parts are put together into one spectrum and one waterfall. Click in it to listen there.

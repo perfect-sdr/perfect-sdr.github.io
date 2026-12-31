@@ -6,7 +6,7 @@ short: Track with a rotator
 
 ## 1. Connect it
 
-1. Open Settings, Antenna rotator.
+1. Open **Listen** and switch on **Antenna** in the **View** menu. Press **Map and setup** in that part, then **Set up**.
 2. Choose the type and the port or address, and the speed of the port.
 3. For Hamlib, start its server first with the number of your controller, for example:
 
@@ -19,10 +19,10 @@ beyond these ends, and uses the overlap and elevations above 90° to avoid a ful
 
 ## 3. Try it by hand
 
-Open **Rotator**. Turn a few degrees to each side and look at the antenna: do the direction and the
+Open the page **Antenna**. Turn a few degrees to each side and look at the antenna: do the direction and the
 cables fit? **Stop** ends every movement.
 
-![The Rotator screen](rotator)
+![The page Antenna](rotator)
 
 ## 4. Follow
 

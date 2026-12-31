@@ -1,7 +1,12 @@
 title: Antenna rotator
 about: Turn the antenna to a station, a country or a satellite, and follow a pass.
 
-![The Rotator screen: the dials, the map with the beam to Japan, and kept directions](rotator)
+![Antenna: the dials, the map with the beam, and kept directions](rotator)
+
+The rotator belongs to [Listen](listen.html). **Antenna** in its **View** menu puts a part beside the waterfall with the direction, **Turn** and
+the kept directions. **Map and setup** there opens the page **Antenna** with the dials and the map.
+
+![Listen with the Antenna part at the right](listen-antenna)
 
 - Turns to a callsign, a country, a grid locator, a direction you type, or a place you double-click on the map
 - Two dials show where the antenna points and where it is going. A click on them turns it

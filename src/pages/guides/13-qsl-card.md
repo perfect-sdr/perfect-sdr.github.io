@@ -7,7 +7,7 @@ In Settings, Callsign and place, enter **Operator name**, **City and country**, 
 
 ## 2. Change the design
 
-1. Open **QSL cards**. Press **Edit** below a design, or **New design**.
+1. Open **Logbook** and press **Card designs**. Press **Edit a copy** below a design, or **New design**.
 2. Click a part of the card. Drag it, pull its corner, or change it at the side.
 3. Add a text, a picture of yours, a map, or a detail of the contact such as the report.
 4. Give it a name. The designs that come with the app never change.

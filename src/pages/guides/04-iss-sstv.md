@@ -24,7 +24,7 @@ You do not have to choose anything: mode, slant and a wrong frequency are recogn
 
 ## 3. After the pass
 
-Finished pictures are in `Perfect SDR/SSTV` in your pictures folder, and on the SSTV screen. If the beginning
+Finished pictures are in `Perfect SDR/SSTV` in your pictures folder, and under **Pictures**, SSTV. If the beginning
 of a picture was missed, it is drawn from the first line that was heard.
 
 ## If the picture is bad
@@ -33,4 +33,4 @@ of a picture was missed, it is drawn from the first line that was heard.
 - Half a picture is normal when the ISS rises or sets.
 - Volume and squelch do not matter for the picture.
 
-To try it now: on the start page choose **Sample signals** and open SSTV.
+To try it now: on the start page choose **Sample signals** and open **Pictures**.

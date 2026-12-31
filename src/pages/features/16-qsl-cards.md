@@ -4,7 +4,9 @@ about: Five designs, an editor for your own, and printing four cards on a page.
 ![QSL cards: the designs](qsl)
 
 - Five designs come with the app: Letterpress, Great circle map, Photo, Morse and Satellite.
-- **New design** begins with one of them or almost empty.
+- **Card designs** at the top of the [Logbook](logbook.html) shows them.
+- **Use** makes a design the active one.
+- **New design** begins with one of them or almost empty. **Edit a copy** changes a design of the app in a copy of your own, **Edit** opens your own design.
 - One design is for all contacts. In the logbook you can choose another one for a single contact.
 - Every design works for all your callsigns. With several of them, **Preview as** shows it with each.
 

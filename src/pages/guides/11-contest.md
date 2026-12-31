@@ -3,7 +3,7 @@ about: Running numbers, no station twice, and the file for the organizers.
 
 ## 1. Before it begins
 
-1. Open **Logbook** and press **Contest**.
+1. Open **Logbook**, press **More** and choose **Contest**.
 2. Choose the contest, or type its name as the organizers write it, such as `CQ-WW-SSB`.
 3. Enter what you send. `#` is the running number; other contests want your zone or your DOK.
 4. Choose when the same station counts again: on each band, on each band and mode, or never.

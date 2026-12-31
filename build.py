@@ -25,15 +25,6 @@ PICTURES = {
     "desktop-satellites": (720, 1800),
     "desktop-sstv": (720, 1800),
     "desktop-logbook": (720, 1800),
-    "ipad-listen": (720, 1800),
-    "ipad-propagation": (720, 1376),
-    "iphone-listen": (400, 800),
-    "iphone-setting": (400, 800),
-    "iphone-satellites": (400, 800),
-    "android-tablet": (720, 1800),
-    "android-listen": (400, 800),
-    "android-satellites": (400, 800),
-    "android-logbook": (400, 800),
 }
 # Widths of the pictures in src/pictures, which are only for this site.
 OWN_WIDTHS = (720, 1800)

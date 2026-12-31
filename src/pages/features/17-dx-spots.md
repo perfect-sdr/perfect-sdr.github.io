@@ -1,7 +1,24 @@
 title: DX spots
-about: DX cluster, parks and PSK Reporter in one list, on band maps and on the waterfall.
+about: Who is on the air now, in plain words: DX cluster, parks and PSK Reporter in one list.
 
-![DX spots: sources and filters, the list, and the band map](dx-spots)
+![DX spots: stations that are new for you, and what to do with the chosen one](dx-spots)
+
+The screen is made for people who have never used a DX cluster. The list says each station in plain words: who it is, the mode and the band,
+and who heard it how far from you.
+
+| | |
+|---|---|
+| **Best chance** | Stations that were heard near you, the nearest listener first |
+| **New for you** | Stations that are not in your logbook yet |
+| **Parks and summits** | POTA, WWFF and SOTA |
+| **Everything** | All stations |
+
+Press a station, and the card beside the list says what to do next: listen, answer, write it into the logbook. **Turn the antenna** points a
+rotator at it. While you listen, the callsigns stand on the waterfall. If a station listens elsewhere, such as `up 2`, a transceiver can be set to split.
+
+## Sources
+
+They are off at first.
 
 - **DX cluster**: about 50 nodes to choose from, and any DX Spider, CC Cluster or AR-Cluster node, several at once
 - **Skimmer spots**: what the automatic receivers of the Reverse Beacon Network hear
@@ -9,13 +26,12 @@ about: DX cluster, parks and PSK Reporter in one list, on band maps and on the w
 - **Web cluster**: spots from HamQTH, where a cluster cannot be reached
 - **PSK Reporter**: what receivers near you hear, or who hears you
 
-Press a callsign to listen there. It also goes into the line of the logbook, and with a rotator **Turn** points the antenna at it. While you listen, the
-callsigns stand on the waterfall. If a station listens elsewhere, such as `up 2`, a transceiver can be set to split.
+## Table and maps
 
-## The list and the maps
+![Table: all columns, and a band map beside it](dx-table)
 
-- More than 40 columns to choose from, such as distance, direction, zones, and what is worked and confirmed
-- Up to ten band maps, each with its own band and filter
+- **Table** shows the same stations with more than 40 columns to choose from, such as distance, direction, zones, and what is worked and confirmed
+- **Band map**: up to ten, each with its own band and filter
 - **World map** with night and grey line, and the way to the station
 - How many spots each band has, announcements, and a console for the node
 
