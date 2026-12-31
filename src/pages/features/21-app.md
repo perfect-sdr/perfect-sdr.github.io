@@ -4,8 +4,9 @@ short: The app itself
 
 ## Menu
 
-The menu shows only what you use. Choose a group such as Make contacts, Satellites or Just listen at the first start, or switch single
-modules in the settings.
+The menu has one entry for each job: Listen, Satellites, Logbook, Awards, DX spots, Pictures, Digital, Handhelds, Calendar, Recordings,
+Transceiver and My stations. It shows only what you use. Choose a group such as Make contacts, Satellites or Just listen at the first start, or switch single
+modules in Settings, **Modules in the menu**. What belongs to one screen is set up on that screen, with **Set up** at its upper right.
 
 ![Choosing the modules at the first start](modules)
 
@@ -23,7 +24,7 @@ each change as soon as you save it. [How to write one](https://github.com/perfec
 
 ## Languages and screen readers
 
-The app speaks English, German and Turkish. Everything can be reached with the keyboard, with [keys of your own](transceiver.html#own-keys-and-tuning-knobs), and Narrator, NVDA, VoiceOver, TalkBack and Orca
+The app speaks English, German and Turkish. The first page of the setup asks for the language, and Settings, **Language** changes it later. Everything can be reached with the keyboard, with [keys of your own](transceiver.html#own-keys-and-tuning-knobs), and Narrator, NVDA, VoiceOver, TalkBack and Orca
 get the names and values.
 
 ## Help inside the app

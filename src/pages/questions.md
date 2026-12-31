@@ -25,7 +25,7 @@ No. It loads orbits, spots, propagation data and callsign lookups if there is a 
 decoders work, and satellite passes stay right for about two weeks.
 
 ### Which languages does it speak?
-English, German and Turkish. It takes the language of the device, and Settings, Appearance changes it.
+English, German and Turkish. The first page of the setup asks for it, and Settings, Language changes it.
 
 ### Does it collect data about me?
 No. Reports about crashes are only sent if you switch that on, and you can read each one. The [privacy policy](privacy.html) lists
@@ -112,13 +112,13 @@ Look whether the receiver is muted (key M), whether **Squelch** is too high, and
 one radio only the one you chose last is heard. While scanning there is no sound.
 
 ### The frequency is a little wrong
-That is normal for cheap sticks. Type a frequency you know in Settings, Radios and press **Calibrate**.
+That is normal for cheap sticks. Type a frequency you know in Settings, Radios and correction and press **Calibrate**.
 
 ### FT8 shows signals but no messages
 The clock of the computer is wrong. It has to be right to about a second. Switch on the automatic time of the system.
 
 ### The picture is slow
-Lower speed and resolution in Settings, Appearance, and switch off the 3D view. On Linux the app needs a graphics driver with Vulkan.
+Lower **Speed** and **Resolution** of the waterfall in the Set up of Listen, and switch off the 3D view. On Linux the app needs a graphics driver with Vulkan.
 
 ### How do I get a new version?
 The app says when there is one, and installs it with a click on Windows, macOS, and with the AppImage. A `.deb`, `.rpm`, `.flatpak` or `.apk` is loaded and

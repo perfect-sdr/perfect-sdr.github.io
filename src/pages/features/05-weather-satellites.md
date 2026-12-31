@@ -3,7 +3,7 @@ about: Pictures of the earth from Meteor-M2 3 and Meteor-M2 4, line by line whil
 
 ![Weather: a sample picture, and the signal beside it](weather)
 
-The satellites Meteor-M2 3 and Meteor-M2 4 send what they see below them while they pass (LRPT). Open **Weather** and choose 137.9 MHz, or
+The satellites Meteor-M2 3 and Meteor-M2 4 send what they see below them while they pass (LRPT). Open **Pictures**, then **Weather**, and choose 137.9 MHz, or
 137.1 MHz, their reserve. The picture appears by itself and is saved when the satellite is gone: in color, and once for each of the three channels
 it sends. This also works while another screen is open.
 

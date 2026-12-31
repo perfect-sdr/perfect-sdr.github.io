@@ -24,7 +24,7 @@ direction.
 | **Satellite data** | Frequencies, tones and orbital elements. All of it can be changed, and a satellite can be added by hand |
 | **Radio** | Which radio gets which frequency, converters, and fine corrections |
 
-![The schedule of all favorites for a day](satellites-schedule)
+![Next passes of one satellite, with the course of the chosen pass](satellites-schedule)
 
 - **Now** moves the sky to any time, or lets it run faster.
 - **Alarms** rings before a satellite rises, and can say aloud where it is.

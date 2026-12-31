@@ -14,9 +14,9 @@ about: Send contacts to LoTW, eQSL, QRZ, Club Log and others, fetch confirmation
 | HamQTH | Yes | Yes | No |
 | QRZCQ | Yes, at most once a minute | Sends the contact again | No |
 
-## One screen for all
+## One page for all
 
-For each service the screen lists:
+**Online logs** is under **More** in the [Logbook](logbook.html). **Set up account** asks only what the service needs. For each service the page lists:
 
 | List | What you can do |
 |---|---|

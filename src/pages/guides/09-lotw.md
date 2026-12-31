@@ -17,7 +17,7 @@ LoTW is the most work, because the ARRL checks who you are. The others need only
 
 ### 2. Connect it
 
-1. Open **Online logs**, choose LoTW and press **Set up**.
+1. Open **Logbook**, press **More** and choose **Online logs**. Choose LoTW and press **Set up account**.
 2. The app finds the station location that has your callsign and locator. If you want one for all contacts, choose it as **TQSL station location**.
 3. To fetch confirmations, enter name and password of the LoTW website.
 4. Switch on **Send new contacts to LoTW** and **Fetch confirmations from LoTW**.

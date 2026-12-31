@@ -8,11 +8,14 @@ about: See who is on the air, filter what is new for you, and be told about rare
 ![DX spots](dx-spots)
 
 1. Open **DX spots**.
-2. Switch on **DX cluster**. Under **Nodes, signing in and commands** you can choose other nodes, also several.
+2. Press the button for the sources and switch on **DX cluster**. Under **Nodes, signing in and commands** you can choose other nodes, also several.
 3. Switch on **POTA spots** if you like parks.
 4. **Skimmer spots** adds what automatic receivers hear. That is a lot: use it with filters.
 
 ## 2. Show only what is useful
+
+**Best chance** lists the stations that were heard near you, **New for you** those that are not in your logbook.
+**Filters** has the rest.
 
 With **Own filters** you keep such a choice under a name.
 
@@ -23,8 +26,8 @@ With **Own filters** you keep such a choice under a name.
 
 ## 3. Go there
 
-Press a callsign. The receiver is tuned to it, and the callsign goes into the line of the logbook. With a rotator, **Turn** points
-the antenna there. On the Listen screen the callsigns stand on the waterfall.
+Press a station. The receiver is tuned to it, the callsign goes into the line of the logbook, and the card beside the list says
+what to do next. With a rotator, **Turn the antenna** points the antenna there. On the Listen screen the callsigns stand on the waterfall.
 
 A spot says that somebody else hears the station, maybe on another continent. "Heard by" tells who.
 

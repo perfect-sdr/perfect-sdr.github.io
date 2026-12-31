@@ -5,20 +5,21 @@ A program without a window, `perfect-sdr-station`, runs beside the radio, for ex
 tablet or phone tunes the radio and gets sound and waterfall. If the app itself already runs beside the radio, the
 switch **Share this radio** does the same.
 
-## The Stations screen
+## My stations
 
-![Stations: the steps to a new station](stations)
+![A station: its state, its receiver, and the public page](stations)
 
-Stations in your network, and in your Tailscale or NetBird, appear by themselves. For a new one, press **Add a station** and say which computer is
+**My stations** shows each station as a card. Stations in your network, and in your Tailscale or NetBird, appear by themselves. For a new one, press **Add a station** and say which computer is
 beside the radio and how the radio is connected. The app shows the steps, with the line to copy.
 
-Of your own station you see:
+Press a station to open it. Of your own station you see:
 
 - **Overview**: how well the line carries, updates and starting it again
 - **Receivers**: everything plugged in there. Switch on what the station uses, and leave out what another program needs
 - **People**: who may use it, each with a code of their own, and what they may do
 - **[Public page](public-page.html)**: whether it is on and who listens
 - **Journal**: what the station has written down
+- **Recordings**: what it records by itself
 
 The switch that makes this computer a station is in Settings, **Remote access**. That page also has the ways from outside with their steps.
 

@@ -10,12 +10,10 @@ In the other program look for Export and ADIF. Export all contacts, with as many
 
 ## 2. Import
 
-1. Open **Logbook** and press **Import**.
+1. Open **Logbook**, press **More**, then **Files**, and choose **Import**.
 2. Choose the file. The app shows what is in it. Nothing is saved yet.
 3. Choose what happens to contacts that are there already. **Fill in what is missing** keeps what you have and adds only what is empty.
 4. Press the button with the number of contacts. **Undo** takes all of it back.
-
-![What came with the file](import)
 
 You can import as often as you like, no contact comes in twice unless you choose **Add them again**. All fields are kept, also those the app
 does not show, and are in the file again when you export.
@@ -30,7 +28,7 @@ does not show, and are in the file again when you export.
 
 ## 4. Fill the gaps
 
-With a callbook set up in Settings, Callbook and countries, **Look up** in the logbook finds name and place where they are missing. Then set up the
+With a callbook set up under **More**, **Callbook**, **Look up** in the logbook finds name and place where they are missing. Then set up the
 [online logs](lotw.html), so that new confirmations arrive by themselves.
 
 ## Export
@@ -39,5 +37,5 @@ With a callbook set up in Settings, Callbook and countries, **Look up** in the l
 
 ## Log together with WSJT-X or N1MM
 
-Press **Statistics** in the logbook and choose **Other programs**. Switch on **Contacts from other programs**. In WSJT-X, open Settings,
+In the logbook open **More**, **Statistics**, then **Logbook tools**, and choose **Other programs**. Switch on **Contacts from other programs**. In WSJT-X, open Settings,
 Reporting, and set UDP Server to `127.0.0.1` and the port to `2237`. From then on each contact you log there is here too.

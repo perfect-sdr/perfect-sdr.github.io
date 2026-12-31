@@ -9,9 +9,7 @@ about: Listen with the phone on the road to the radio at home, without opening a
 1. There, choose the receiver of the radio, open Settings, Remote access and switch on **Share this radio**. The page shows a password.
 2. Switch on **Tailscale** on the same page and sign in.
 3. On the phone, open Settings, Remote access, choose **Tailscale** and sign in with the same account.
-4. Open **Stations**, choose the station in the list and type the password once.
-
-![This computer as a station, at the bottom of the page Remote access](remote-share)
+4. Open **My stations**, choose the station in the list and type the password once.
 
 In the app the radio then has ", remote" behind its name.
 
@@ -19,7 +17,7 @@ The computer must not go to sleep.
 
 ## Without Tailscale
 
-The page **Remote access** shows the steps for each way. At home, or with one of these, type the address of the station and its password under **Stations**.
+The page **Remote access** shows the steps for each way. At home, or with one of these, type the address of the station and its password under **My stations**.
 
 - **NetBird**: install its app on both sides and sign in with the same account. The address is the one NetBird shows for the computer beside the radio.
 - **Own server**: a Headscale server that belongs to you. Type its address in the app and at the station.
@@ -27,9 +25,9 @@ The page **Remote access** shows the steps for each way. At home, or with one of
 
 ## On a Raspberry Pi without a screen
 
-The app guides you too: **Stations**, **Add a station** shows these steps for your computer, with the line to copy.
+The app guides you too: **My stations**, **Add a station** shows these steps for your computer, with the line to copy.
 
-![Add a station: which computer, how the radio is connected, and what to do there](stations)
+![A station in the app](stations)
 
 1. Load the file ending in `linux-aarch64.deb` from the [downloads](../#download) and install it:
 
@@ -47,7 +45,7 @@ If you plug a screen into the Raspberry Pi, the app opens there. How to use a tr
 
 ## Let others use it
 
-1. In **Stations**, choose your station and then **People**.
+1. In **My stations**, choose your station and then **People**.
 2. Type a name and press **Add**. The person gets a code and types it where the app asks for the password.
 3. Choose what they may do: move the band, use the recordings, transmit.
 

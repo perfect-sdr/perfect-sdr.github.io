@@ -3,7 +3,7 @@ about: Which bands are open around you, a forecast, the sun, shortwave stations 
 
 ![Propagation: the bands, and the map with the grey line and who was heard](propagation)
 
-Is the band closed, or is something wrong with the antenna? This screen helps to tell.
+Is the band closed, or is something wrong with the antenna? **Propagation**, the second page of [Digital](digital.html), helps to tell.
 
 - **Map**: how far each band reached around you in the last hour, from WSPR reports. With day, night and grey line, the highest frequency that
   comes back (MUF), aurora, and how far your own signal reaches. Flat, or around your station

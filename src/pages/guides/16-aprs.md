@@ -5,10 +5,10 @@ about: See stations, weather and messages around you on the APRS frequency.
 
 1. Enter your grid locator in Settings, Callsign and place, so the app can tell distances.
 2. Press Ctrl+K, type `aprs` and choose **Receive APRS**. It tunes to 144.800 MHz in Europe and 144.390 MHz in North America.
-3. Wait some minutes. Below the waterfall you see who is where, how fast it moves, the weather it measures and messages.
+3. Wait some minutes. **Positions** on the Digital screen lists who is where, how fast it moves, the weather it measures and messages.
 
 Short, rattling bursts in the waterfall are packets. If you see them but nothing is read, the signal is too weak or the
-stick is beside its frequency: calibrate it in Settings, Radios.
+stick is beside its frequency: calibrate it in Settings, Radios and correction.
 
 The ISS relays APRS on 145.825 MHz at times: tune there while it passes, with the same decoder.
 

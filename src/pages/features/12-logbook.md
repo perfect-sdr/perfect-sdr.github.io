@@ -3,6 +3,9 @@ about: A table with any field you like, everything about a station at a glance, 
 
 ![The logbook: the table, and below it what is known about the station](logbook)
 
+The Logbook opens with your contacts. The bar at the top has **Card designs**, **Look up**, **Tools** and **More**. Under **More** are
+**Statistics**, **Online logs**, **Callbook**, **Files** and **Contest**; each opens as a page with a way back.
+
 ## Logging
 
 - Type a callsign and press Enter. Date, time, frequency and mode come from the receiver or the transceiver.
@@ -41,9 +44,23 @@ The search knows every field: `band:20m,40m date>=2026-05 -mode:cw is:confirmed`
 **Undo** takes it back.
 The map of the contacts can be saved for Google Earth and other maps (KML, GeoJSON).
 
-![Statistics by band, mode, country, year and hour](statistics)
+## Statistics
+
+![Analytics: totals, the map of the contacts, and when you were on the air](statistics)
+
+**More**, **Statistics** counts the contacts in the list, for a day, a week, a month, a year or any range.
+
+- **Analytics**: contacts, callsigns, countries, grid squares, the longest contact, the best band and mode, and a calendar of your activity.
+  Press a bar or a day to see its contacts.
+- **My radio recap** makes a picture of your numbers to share, as **Aurora** or **Topographic**, upright or square. **Save PNG** writes it into your
+  pictures folder, **Copy image** puts it on the clipboard. Names and callsigns of others stay out of it.
+- In an empty logbook, **Sample data** shows both with made-up contacts.
+
+![My radio recap](recap)
 
 ## Files
+
+**More**, **Files** has three pages: **Export**, **Import** and **Backup**.
 
 - Reads ADIF, ADX and tables (CSV). Before anything is saved, the app shows what is in the file and what is new.
 - For contacts that are there already you choose: fill in what is missing, leave them out, take those of the file, or add them again.

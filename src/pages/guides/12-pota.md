@@ -22,7 +22,7 @@ You need 10 contacts on one UTC day for a valid activation.
 
 ## 3. The file
 
-1. Open **Logbook**, press **Statistics** and choose **Files**.
+1. Open **Logbook**, press **More** and choose **Files**.
 2. Choose POTA. The app writes a file for each park and day, with the name POTA wants.
 3. Upload it on pota.app under My Log Uploads.
 
