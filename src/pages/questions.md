@@ -10,7 +10,7 @@ Not here? [Ask on GitHub](https://github.com/perfect-sdr/perfect-sdr/issues).
 Nothing. There is no paid version, no trial time, no account and no advertising. The source code is open under the MPL-2.0.
 
 ### Which systems does it run on?
-Windows, macOS with an Apple chip, Linux and Android. For the iPad and the iPhone there is a [test version](./#download) through TestFlight; the App Store is planned.
+Windows, macOS with an Apple chip, Linux and Android. The iPad and the iPhone get it from the [App Store](https://apps.apple.com/app/id6854371798), and the newest version through [TestFlight](./#ios-test).
 
 ### Do I need a license?
 Not for the program. To receive, most countries want no license, but what you may listen to differs from country to country. To transmit
